@@ -1,0 +1,2026 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Signalstation</title>
+
+<!-- iOS "Add to Home Screen" support -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Signalstation">
+<meta name="theme-color" content="#0A0C10">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json,{%22name%22:%22Signalstation%22,%22short_name%22:%22Signalstation%22,%22display%22:%22standalone%22,%22background_color%22:%22%230A0C10%22,%22theme_color%22:%22%230A0C10%22}">
+
+<style>
+  :root{
+    --void:#0A0C10;
+    --panel:#12151B;
+    --panel-raised:#181C24;
+    --panel-sunken:#0E1015;
+    --hairline:#262B35;
+    --hairline-soft:#1B1F28;
+    --text:#ECEAE4;
+    --text-muted:#8890A0;
+    --text-dim:#4B515E;
+    --gold:#D9A441;
+    --gold-dim:#8A6C31;
+    --buy:#4FD1A5;
+    --buy-bg:rgba(79,209,165,0.12);
+    --watch:#E8B944;
+    --watch-bg:rgba(232,185,68,0.12);
+    --avoid:#E8685D;
+    --avoid-bg:rgba(232,104,93,0.12);
+    --font-display:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,ui-sans-serif,system-ui,sans-serif;
+    --font-body:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,ui-sans-serif,system-ui,sans-serif;
+    --font-mono:ui-monospace,'SF Mono','Cascadia Mono','Roboto Mono',Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--void);color:var(--text);font-family:var(--font-body);min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+    padding-top:env(safe-area-inset-top);
+    padding-bottom:calc(66px + env(safe-area-inset-bottom));
+  }
+  ::selection{background:var(--gold-dim);color:var(--void);}
+  button, select, input{font-family:inherit;}
+
+  .tab-page{display:block;}
+  .tab-page[style*="display:none"]{display:none;}
+
+  .tabbar{
+    position:fixed; left:0; right:0; bottom:0; z-index:80;
+    display:flex; background:var(--panel); border-top:1px solid var(--hairline);
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  .tabbar__btn{
+    position:relative; flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:2px; padding:9px 4px 8px; background:none; border:none; color:var(--text-dim);
+    font-size:10px; font-family:var(--font-body); font-weight:600; cursor:pointer; min-height:56px;
+  }
+  .tabbar__btn .icon{font-size:19px; line-height:1; filter:grayscale(1); opacity:.55;}
+  .tabbar__btn.active{color:var(--gold);}
+  .tabbar__btn.active .icon{filter:none; opacity:1;}
+  .tabbar__btn.active::before{
+    content:""; position:absolute; top:0; left:50%; transform:translateX(-50%);
+    width:26px; height:3px; background:var(--gold); border-radius:0 0 3px 3px;
+  }
+
+  .tape{background:#000;border-bottom:1px solid var(--hairline);overflow:hidden;white-space:nowrap;height:38px;}
+  .tape__track{display:inline-flex;align-items:center;height:38px;animation:scroll 42s linear infinite;will-change:transform;}
+  .tape:hover .tape__track{animation-play-state:paused;}
+  @keyframes scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  .tape__item{display:inline-flex;align-items:center;gap:8px;padding:0 20px;font-family:var(--font-mono);font-size:12.5px;letter-spacing:.02em;border-right:1px solid var(--hairline-soft);}
+  .tape__sym{color:var(--gold);font-weight:600;}
+  .tape__price{color:var(--text);}
+  .tape__delta--up{color:var(--buy);}
+  .tape__delta--down{color:var(--avoid);}
+  .tape__empty{padding:0 20px;color:var(--text-dim);font-size:12px;line-height:38px;}
+
+  .shell{max-width:960px;margin:0 auto;padding:18px 16px 90px;}
+
+  header.head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:16px;}
+  .brand h1{font-family:var(--font-display);font-size:20px;font-weight:800;margin:0;letter-spacing:-0.01em;}
+  .brand .dot{color:var(--gold);}
+  .brand p{margin:4px 0 0;color:var(--text-muted);font-size:12px;max-width:36ch;line-height:1.45;}
+  .clock{text-align:right;font-family:var(--font-mono);font-size:11px;color:var(--text-dim);white-space:nowrap;flex-shrink:0;}
+  .clock .live{display:inline-flex;align-items:center;gap:5px;color:var(--buy);font-weight:600;}
+  .live .pip{width:6px;height:6px;border-radius:50%;background:var(--buy);animation:pulse 2s infinite;}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(79,209,165,.55);}70%{box-shadow:0 0 0 7px rgba(79,209,165,0);}100%{box-shadow:0 0 0 0 rgba(79,209,165,0);}}
+
+  .macro{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hairline);border:1px solid var(--hairline);border-radius:10px;overflow:hidden;margin-bottom:14px;}
+  .macro__cell{background:var(--panel);padding:10px 12px;}
+  .macro__label{font-size:9.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--text-dim);margin-bottom:4px;}
+  .macro__value{font-family:var(--font-mono);font-size:14.5px;font-weight:700;color:var(--text);}
+
+  .progress-line{height:2px;background:var(--hairline);border-radius:2px;overflow:hidden;margin-bottom:6px;display:none;}
+  .progress-line.show{display:block;}
+  .progress-line__fill{height:100%;background:var(--gold);width:0%;transition:width .2s;}
+  .progress-label{font-size:11px;color:var(--text-dim);margin:0 0 12px;display:none;font-family:var(--font-mono);}
+  .progress-label.show{display:block;}
+
+  .error-banner{background:var(--avoid-bg);border:1px solid rgba(232,104,93,0.4);color:#F5A69E;padding:11px 12px;border-radius:8px;font-size:12px;margin-bottom:14px;display:none;line-height:1.55;}
+  .error-banner.show{display:block;}
+  .error-banner strong{color:var(--avoid);display:block;margin-bottom:3px;font-size:12.5px;}
+
+  .controls{display:grid;grid-template-columns:1fr;gap:8px;margin-bottom:16px;}
+  .controls__row2{display:grid;grid-template-columns:1fr auto;gap:8px;}
+  .search-wrap{position:relative;}
+  input[type=text]{width:100%;background:var(--panel);border:1px solid var(--hairline);color:var(--text);padding:11px 12px;border-radius:8px;font-size:14px;outline:none;}
+  input[type=text]::placeholder{color:var(--text-dim);}
+  input[type=text]:focus{border-color:var(--gold-dim);}
+  .suggestions{position:absolute;top:calc(100% + 4px);left:0;right:0;background:var(--panel-raised);border:1px solid var(--hairline);border-radius:8px;max-height:240px;overflow-y:auto;z-index:20;display:none;box-shadow:0 8px 24px rgba(0,0,0,.4);}
+  .suggestions.open{display:block;}
+  .suggestion{display:flex;align-items:center;gap:8px;padding:10px 12px;cursor:pointer;font-size:13.5px;border-bottom:1px solid var(--hairline);}
+  .suggestion:last-child{border-bottom:none;}
+  .suggestion:hover, .suggestion:active{background:var(--panel);}
+  .suggestion img{width:18px;height:18px;border-radius:50%;}
+  .suggestion .sym{color:var(--text-dim);font-size:11px;text-transform:uppercase;margin-left:auto;}
+
+  select, .btn{background:var(--panel);border:1px solid var(--hairline);color:var(--text);padding:11px 14px;border-radius:8px;font-size:13.5px;cursor:pointer;min-height:44px;}
+  .btn--gold{background:var(--gold);color:#241c0a;border-color:var(--gold);font-weight:700;white-space:nowrap;}
+  .btn--gold:hover{filter:brightness(1.08);}
+  .btn:disabled{opacity:.5;cursor:default;}
+
+  .rank-wrap{margin-bottom:18px;border:1px solid var(--hairline);border-radius:10px;overflow:hidden;display:none;}
+  .rank-wrap.show{display:block;}
+  .rank-head{display:grid;grid-template-columns:52px 1fr 64px;gap:10px;padding:8px 12px;background:var(--panel-sunken);font-size:9.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--text-dim);font-weight:700;}
+  .rank-row{display:grid;grid-template-columns:52px 1fr 64px;align-items:center;gap:10px;padding:11px 12px;background:var(--panel);border-top:1px solid var(--hairline-soft);cursor:pointer;transition:background .15s;}
+  .rank-row:active, .rank-row:hover{background:var(--panel-raised);}
+  .rank-sym{font-weight:700;font-size:12.5px;}
+  .rank-mid{display:flex;align-items:center;gap:8px;min-width:0;}
+  .rank-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;}
+  .rank-label{font-size:12px;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .rank-score{font-family:var(--font-mono);font-weight:700;font-size:14px;text-align:right;}
+  .rank-delta{font-family:var(--font-mono);font-size:10.5px;text-align:right;margin-top:1px;}
+
+  .grid{display:grid;grid-template-columns:1fr;gap:10px;}
+  @media(min-width:680px){.grid{grid-template-columns:1fr 1fr;}}
+
+  .card{background:var(--panel);border:1px solid var(--hairline);border-left:3px solid var(--hairline);border-radius:10px;padding:14px;}
+  .card[data-signal="buy"]{border-left-color:var(--buy);}
+  .card[data-signal="watch"]{border-left-color:var(--watch);}
+  .card[data-signal="avoid"]{border-left-color:var(--avoid);}
+
+  .card__top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:10px;}
+  .card__id{display:flex;align-items:center;gap:9px;min-width:0;}
+  .avatar{width:28px;height:28px;border-radius:50%;flex-shrink:0;position:relative;background:#3A3F4B;display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:12px;font-weight:700;color:var(--text);overflow:hidden;}
+  .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .card__name{font-weight:700;font-size:14.5px;font-family:var(--font-display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .card__sym{font-size:10.5px;color:var(--text-dim);text-transform:uppercase;letter-spacing:.04em;}
+
+  .signal-chip{display:flex;align-items:baseline;gap:6px;padding:6px 10px;border-radius:9px;flex-shrink:0;}
+  .signal-chip--buy{background:var(--buy-bg);}
+  .signal-chip--watch{background:var(--watch-bg);}
+  .signal-chip--avoid{background:var(--avoid-bg);}
+  .signal-chip__score{font-family:var(--font-mono);font-size:17px;font-weight:800;line-height:1;}
+  .signal-chip__label{font-size:10px;font-weight:700;letter-spacing:.02em;white-space:nowrap;}
+  .signal-chip--buy .signal-chip__score, .signal-chip--buy .signal-chip__label{color:var(--buy);}
+  .signal-chip--watch .signal-chip__score, .signal-chip--watch .signal-chip__label{color:var(--watch);}
+  .signal-chip--avoid .signal-chip__score, .signal-chip--avoid .signal-chip__label{color:var(--avoid);}
+
+  .card__price-row{display:flex;align-items:baseline;gap:10px;margin-bottom:4px;flex-wrap:wrap;}
+  .card__price{font-family:var(--font-mono);font-size:19px;font-weight:700;}
+  .card__deltas{display:flex;gap:9px;font-family:var(--font-mono);font-size:11.5px;}
+  .delta-up{color:var(--buy);}
+  .delta-down{color:var(--avoid);}
+
+  .phase-line{font-size:11.5px;color:var(--text-muted);margin-bottom:9px;}
+  .phase-line strong{color:var(--text);font-weight:600;}
+
+  .spark-wrap{position:relative;margin-bottom:10px;}
+  .spark{display:block;width:100%;height:42px;}
+  .spark-caption{position:absolute;right:0;bottom:-2px;font-size:9px;color:var(--text-dim);font-family:var(--font-mono);}
+
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px;}
+  .tag{font-size:10.5px;padding:3px 8px;border-radius:5px;background:var(--panel-raised);color:var(--text-muted);border:1px solid var(--hairline);}
+  .tag--pos{color:var(--buy);border-color:rgba(79,209,165,.3);}
+  .tag--neg{color:var(--avoid);border-color:rgba(232,104,93,.3);}
+  .tag--warn{color:var(--watch);border-color:rgba(232,185,68,.35);}
+
+  .detail-toggle{width:100%;background:var(--panel-raised);border:1px solid var(--hairline);color:var(--text-muted);padding:10px;border-radius:7px;font-size:12px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;min-height:40px;}
+  .detail-toggle .chev{transition:transform .2s;font-size:10px;}
+  .card.open .detail-toggle .chev{transform:rotate(180deg);}
+  .detail-body{max-height:0;overflow:hidden;transition:max-height .25s ease;}
+  .card.open .detail-body{max-height:900px;margin-top:10px;}
+
+  .breakdown{margin-bottom:12px;}
+  .bd-row{display:grid;grid-template-columns:110px 1fr 36px;align-items:center;gap:8px;margin-bottom:7px;font-size:11px;color:var(--text-muted);}
+  .bd-track{position:relative;height:7px;background:var(--panel-sunken);border-radius:4px;overflow:hidden;}
+  .bd-track::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--hairline);}
+  .bd-fill{position:absolute;top:0;bottom:0;border-radius:4px;}
+  .bd-val{font-family:var(--font-mono);font-size:11px;text-align:right;}
+
+  .risk-box{background:var(--panel-sunken);border:1px solid var(--hairline);border-radius:8px;padding:11px 12px;margin-bottom:10px;}
+  .risk-box__title{font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--text-dim);margin-bottom:9px;font-weight:700;}
+  .risk-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .risk-item__label{font-size:10.5px;color:var(--text-muted);}
+  .risk-item__value{font-family:var(--font-mono);font-size:13px;margin-top:2px;font-weight:600;}
+
+  .card__foot{display:flex;justify-content:space-between;align-items:center;padding-top:2px;}
+  .card__updated{font-size:10px;color:var(--text-dim);}
+  .remove-btn{background:none;border:none;color:var(--text-dim);font-size:11.5px;cursor:pointer;padding:6px 4px;min-height:32px;}
+  .remove-btn:hover{color:var(--avoid);}
+
+  .skeleton-line{height:11px;background:var(--panel-raised);border-radius:4px;animation:shimmer 1.4s infinite;}
+  @keyframes shimmer{0%,100%{opacity:.35;}50%{opacity:.85;}}
+
+  .card--failed{display:flex;flex-direction:column;gap:10px;align-items:flex-start;}
+  .card--failed .msg{font-size:12.5px;color:var(--text-muted);line-height:1.5;}
+  .retry-btn{background:var(--panel-raised);border:1px solid var(--hairline);color:var(--text);padding:8px 14px;border-radius:7px;font-size:12.5px;cursor:pointer;}
+  .retry-btn:hover{border-color:var(--gold-dim);}
+
+  .insufficient{font-size:12px;color:var(--text-muted);padding:14px 2px;line-height:1.5;}
+
+  .empty{text-align:center;color:var(--text-muted);padding:40px 20px;font-size:13px;border:1px dashed var(--hairline);border-radius:12px;}
+
+  .method{margin-top:22px;border:1px solid var(--hairline);border-radius:10px;overflow:hidden;}
+  .method__head{display:flex;justify-content:space-between;align-items:center;padding:13px 14px;cursor:pointer;font-size:13px;font-weight:700;background:var(--panel);min-height:44px;}
+  .method__chevron{transition:transform .2s;color:var(--text-dim);}
+  .method.open .method__chevron{transform:rotate(180deg);}
+  .method__body{max-height:0;overflow:hidden;transition:max-height .3s ease;background:var(--panel);}
+  .method.open .method__body{max-height:1400px;}
+  .method__body-inner{padding:0 14px 14px;font-size:12.5px;color:var(--text-muted);line-height:1.65;}
+  .method__body-inner h4{color:var(--text);font-size:12.5px;margin:14px 0 4px;}
+  .method__body-inner h4:first-child{margin-top:0;}
+  .method__body-inner ul{margin:4px 0;padding-left:18px;}
+  .method__body-inner code{font-family:var(--font-mono);background:var(--panel-raised);padding:1px 5px;border-radius:4px;font-size:11.5px;}
+
+  .install-row{display:flex;align-items:flex-start;gap:10px;margin-top:16px;padding:13px 14px;background:var(--panel);border:1px solid var(--hairline);border-radius:10px;font-size:12.5px;color:var(--text-muted);line-height:1.55;}
+  .install-row .ico{font-size:18px;flex-shrink:0;}
+
+  .discover-section{margin-bottom:8px;}
+  .discover-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:10px;}
+  .discover-head h2{font-family:var(--font-display);font-size:16px;margin:0;font-weight:800;}
+  .discover-head p{font-size:11px;color:var(--text-muted);margin:4px 0 0;line-height:1.4;}
+  .discover-empty{text-align:center;color:var(--text-muted);padding:24px 18px;font-size:12.5px;border:1px dashed var(--hairline);border-radius:12px;line-height:1.6;}
+  .discover-tag{font-size:9px;text-transform:uppercase;letter-spacing:.05em;color:var(--gold);font-weight:700;margin-left:6px;}
+  .add-wl-btn{background:var(--panel-raised);border:1px solid var(--gold-dim);color:var(--gold);font-size:11.5px;font-weight:600;padding:6px 10px;border-radius:6px;cursor:pointer;min-height:32px;}
+  .add-wl-btn:hover{background:var(--gold);color:#241c0a;}
+  .add-wl-btn:disabled{opacity:.5;cursor:default;}
+
+  .section-divider{display:flex;align-items:center;gap:10px;margin:26px 0 14px;color:var(--text-dim);font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  .section-divider::before, .section-divider::after{content:"";flex:1;height:1px;background:var(--hairline);}
+
+  .risk-flag{background:rgba(232,185,68,0.08);border:1px solid rgba(232,185,68,0.3);color:var(--watch);font-size:11.5px;padding:10px 12px;border-radius:8px;margin-bottom:12px;line-height:1.5;}
+
+  .flame-chip{display:flex;align-items:baseline;gap:6px;padding:6px 10px;border-radius:9px;flex-shrink:0;background:rgba(232,104,93,0.14);}
+  .flame-chip__score{font-family:var(--font-mono);font-size:17px;font-weight:800;line-height:1;color:#F0824F;}
+  .flame-chip__label{font-size:10px;font-weight:700;letter-spacing:.02em;white-space:nowrap;color:#F0824F;}
+
+  .pt-config{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--panel);border:1px solid var(--hairline);border-radius:10px;padding:11px 12px;margin-bottom:12px;}
+  .pt-config label{font-size:12px;color:var(--text-muted);}
+  .pt-config__input{display:flex;align-items:center;gap:4px;background:var(--panel-sunken);border:1px solid var(--hairline);border-radius:7px;padding:6px 10px;}
+  .pt-config__input span{color:var(--text-dim);font-size:13px;}
+  .pt-config__input input{width:70px;background:none;border:none;color:var(--text);font-family:var(--font-mono);font-size:14px;text-align:right;outline:none;}
+
+  .pt-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--hairline);border:1px solid var(--hairline);border-radius:10px;overflow:hidden;margin-bottom:12px;}
+
+  .portfolio-cap-bar{background:var(--panel);border:1px solid var(--hairline);border-radius:10px;padding:12px 13px;margin-bottom:12px;}
+  .portfolio-cap-bar__row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;font-size:12px;}
+  .portfolio-cap-bar__pct{font-family:var(--font-mono);font-weight:800;font-size:16px;}
+  .portfolio-cap-bar__track{position:relative;height:10px;background:var(--panel-sunken);border-radius:5px;overflow:hidden;}
+  .portfolio-cap-bar__fill{position:absolute;top:0;left:0;bottom:0;border-radius:5px;transition:width .3s;}
+  .portfolio-cap-bar__cap-mark{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--text);}
+  .portfolio-cap-bar__warning{margin-top:8px;font-size:11.5px;color:var(--avoid);line-height:1.5;}
+  .pt-summary__cell{background:var(--panel);padding:9px 8px;text-align:center;}
+  .pt-summary__label{font-size:9px;text-transform:uppercase;letter-spacing:.04em;color:var(--text-dim);margin-bottom:3px;}
+  .pt-summary__value{font-family:var(--font-mono);font-size:14px;font-weight:700;}
+
+  .pt-row{background:var(--panel);border:1px solid var(--hairline);border-radius:10px;padding:12px 13px;margin-bottom:8px;}
+  .pt-row__top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:8px;}
+  .pt-row__coin{display:flex;align-items:center;gap:8px;}
+  .pt-row__name{font-weight:700;font-size:13.5px;font-family:var(--font-display);}
+  .pt-row__meta{font-size:10.5px;color:var(--text-dim);margin-top:1px;}
+  .pt-row__pnl{text-align:right;}
+  .pt-row__pnl-pct{font-family:var(--font-mono);font-weight:800;font-size:16px;}
+  .pt-row__pnl-eur{font-family:var(--font-mono);font-size:11px;color:var(--text-muted);}
+  .pt-row__prices{display:flex;justify-content:space-between;font-size:11px;color:var(--text-muted);margin-bottom:8px;font-family:var(--font-mono);}
+  .pt-close-btn{width:100%;background:var(--panel-raised);border:1px solid var(--hairline);color:var(--text-muted);padding:8px;border-radius:7px;font-size:12px;cursor:pointer;min-height:36px;}
+  .pt-close-btn:hover{border-color:var(--gold-dim);color:var(--text);}
+  .pt-empty{text-align:center;color:var(--text-muted);padding:20px 16px;font-size:12.5px;border:1px dashed var(--hairline);border-radius:12px;line-height:1.6;}
+  .pt-history-toggle{display:flex;align-items:center;justify-content:center;gap:6px;background:var(--panel-raised);border:1px solid var(--hairline);color:var(--text-muted);padding:9px;border-radius:7px;font-size:12px;cursor:pointer;margin-top:8px;min-height:38px;}
+  .pt-history-toggle .chev{transition:transform .2s;font-size:10px;}
+  .pt-history-toggle.open .chev{transform:rotate(180deg);}
+  .pt-history-body{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .pt-history-body.open{max-height:2000px;margin-top:8px;}
+  .pt-closed-row{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;background:var(--panel-sunken);border-radius:8px;margin-bottom:6px;font-size:12px;}
+  .pt-closed-row__meta{color:var(--text-dim);font-size:10.5px;}
+
+  .start-pt-btn{background:var(--panel-raised);border:1px solid var(--hairline);color:var(--text-muted);font-size:11px;padding:6px 9px;border-radius:6px;cursor:pointer;min-height:32px;}
+  .start-pt-btn:hover{border-color:var(--gold-dim);color:var(--gold);}
+  .start-pt-btn:disabled{opacity:.5;cursor:default;}
+
+  .disclaimer{margin-top:14px;font-size:11px;color:var(--text-dim);line-height:1.6;padding:0 2px;}
+</style>
+</head>
+<body>
+
+<div class="tape"><div class="tape__track" id="tapeTrack"><span class="tape__empty">Watchlist leer</span></div></div>
+
+<div class="shell">
+
+  <header class="head">
+    <div class="brand">
+      <h1>Signal<span class="dot">station</span></h1>
+      <p>Gewichtetes Multi-Faktor-Scoring aus Trend, Momentum, Volatilität, relativer Stärke vs. BTC und Volumen.</p>
+    </div>
+    <div class="clock">
+      <div class="live"><span class="pip"></span> LIVE</div>
+      <div id="lastUpdated">–</div>
+    </div>
+  </header>
+
+  <div class="macro" id="macroStrip">
+    <div class="macro__cell"><div class="macro__label">Fear &amp; Greed</div><div class="macro__value" id="mFng">–</div></div>
+    <div class="macro__cell"><div class="macro__label">BTC-Dominanz</div><div class="macro__value" id="mDom">–</div></div>
+    <div class="macro__cell"><div class="macro__label">Gesamtmarkt 24h</div><div class="macro__value" id="mCap">–</div></div>
+  </div>
+
+  <div class="tab-page active" data-tab="home">
+
+  <div class="discover-section" id="briefingSection" style="display:none;">
+    <div class="discover-head">
+      <div><h2>📋 Tägliches Briefing</h2><p id="briefingSubtitle">–</p></div>
+    </div>
+    <div class="grid" id="briefingGrid"></div>
+    <div class="discover-empty" id="briefingEmpty" style="display:none;">Aktuell keine Kandidaten im letzten Briefing.</div>
+    <div id="stockFocusWrap" style="display:none;">
+      <div class="section-divider" style="margin:20px 0 14px;"><span>Aktien im Fokus</span></div>
+      <p style="font-size:11.5px;color:var(--text-dim);margin:-6px 0 12px;">Stärkste beobachtete Aktien unabhängig von der Kaufsignal-Schwelle — Aktien schwanken strukturell weniger als Krypto und überschreiten sie seltener.</p>
+      <div class="grid" id="stockFocusGrid"></div>
+    </div>
+  </div>
+
+  <div class="discover-section" id="trackRecordSection" style="display:none;">
+    <div class="discover-head">
+      <div><h2>📊 Track Record</h2><p id="trackRecordSubtitle">–</p></div>
+    </div>
+    <div id="trackRecordBody"></div>
+  </div>
+
+  <div class="discover-empty" id="homeWelcome">
+    👋 Noch nichts eingerichtet.<br><br>
+    Verbinde dein GitHub-Watcher-Repo, dann erscheinen dein tägliches Briefing und der Track Record automatisch hier — genau dort, wo du sie beim Öffnen zuerst siehst.
+    <br><br>
+    <button class="btn btn--gold" id="homeWelcomeSetupBtn" style="min-height:44px;">Jetzt einrichten →</button>
+  </div>
+
+  </div><!-- /tab-home -->
+
+  <div class="tab-page" data-tab="markets" style="display:none;">
+
+  <div class="discover-section">
+    <div class="discover-head">
+      <div>
+        <h2>🔍 Entdeckt für dich</h2>
+        <p id="discoverySubtitle">Wird beim Öffnen automatisch gescannt…</p>
+      </div>
+      <button class="btn" id="rescanBtn">Neu scannen</button>
+    </div>
+    <div class="progress-line" id="discoveryProgressLine"><div class="progress-line__fill" id="discoveryProgressFill"></div></div>
+    <div class="progress-label" id="discoveryProgressLabel"></div>
+    <div class="error-banner" id="discoveryErrorBanner"></div>
+    <div class="grid" id="discoveryGrid"></div>
+    <div class="discover-empty" id="discoveryEmpty" style="display:none;">Aktuell keine überzeugenden Kandidaten im Scan gefunden. Versuch's später nochmal — der Markt ändert sich laufend.</div>
+  </div>
+
+  <div class="discover-section" id="shortTermSection" style="display:none;">
+    <div class="discover-head">
+      <div>
+        <h2>⚡ Kurzfristig im Fokus</h2>
+        <p>Volumen-/Ausbruchssignale der letzten Tage — hochspekulativ, kein Ersatz für die Hauptanalyse.</p>
+      </div>
+    </div>
+    <div class="risk-flag">⚠️ Diese Kandidaten basieren auf sehr kurzfristigem Momentum (Volumenschub, Ausbruch, Beschleunigung) — deutlich unzuverlässiger als der Haupt-Score. Für sehr kleine, spekulative Positionsgrößen gedacht.</div>
+    <div class="grid" id="shortTermGrid"></div>
+  </div>
+
+  </div><!-- /tab-markets part 1 -->
+
+  <div class="tab-page" data-tab="portfolio" style="display:none;">
+
+  <div class="discover-section">
+    <div class="discover-head">
+      <div>
+        <h2>📊 Meine Probeversuche</h2>
+        <p>Simulierte Positionen, um die Signale ohne echtes Geld zu überprüfen.</p>
+      </div>
+    </div>
+    <div class="pt-config">
+      <label for="ptDefaultInput">Standardbetrag pro Probeversuch</label>
+      <div class="pt-config__input"><span>€</span><input type="number" step="1" min="1" inputmode="decimal" id="ptDefaultInput" value="100"></div>
+    </div>
+    <div class="pt-config">
+      <label for="portfolioTotalInput">Gesamtes investierbares Vermögen</label>
+      <div class="pt-config__input"><span>€</span><input type="number" step="100" min="0" inputmode="decimal" id="portfolioTotalInput" placeholder="0 = deaktiviert"></div>
+    </div>
+    <div class="pt-config">
+      <label for="portfolioBtcCapInput">Max. Bitcoin-Anteil am Gesamtvermögen</label>
+      <div class="pt-config__input"><input type="number" step="1" min="1" max="100" inputmode="decimal" id="portfolioBtcCapInput" value="25"><span>%</span></div>
+    </div>
+    <div class="pt-config">
+      <label for="portfolioAltCapInput">Max. Altcoin-Anteil am Gesamtvermögen</label>
+      <div class="pt-config__input"><input type="number" step="1" min="1" max="100" inputmode="decimal" id="portfolioAltCapInput" value="5"><span>%</span></div>
+    </div>
+    <div class="portfolio-cap-bar" id="portfolioBtcCapBar" style="display:none;"></div>
+    <div class="portfolio-cap-bar" id="portfolioAltCapBar" style="display:none;"></div>
+    <div class="pt-summary" id="ptSummary" style="display:none;"></div>
+    <div id="ptOpenList"></div>
+    <div class="pt-empty" id="ptEmpty">Noch keine Probeversuche gestartet. Bei jeder Karte unten in den Details auf „📝 Probeversuch" tippen.</div>
+    <div class="pt-history-toggle" id="ptHistoryToggle" style="display:none;"><span id="ptHistoryLabel">Verlauf anzeigen</span><span class="chev">▾</span></div>
+    <div id="ptClosedList" class="pt-history-body"></div>
+  </div>
+
+  </div><!-- /tab-portfolio -->
+
+  <div class="tab-page" data-tab="markets" style="display:none;">
+
+  <div class="section-divider"><span>Meine Watchlist</span></div>
+
+  <div class="progress-line" id="progressLine"><div class="progress-line__fill" id="progressFill"></div></div>
+  <div class="progress-label" id="progressLabel"></div>
+
+  <div class="error-banner" id="errorBanner"></div>
+
+  <div class="controls">
+    <div class="search-wrap">
+      <input type="text" id="searchInput" placeholder="Coin hinzufügen (z. B. Solana, ADA…)" autocomplete="off">
+      <div class="suggestions" id="suggestions"></div>
+    </div>
+    <div class="controls__row2">
+      <select id="intervalSelect" title="Auto-Refresh">
+        <option value="0">Kein Auto-Refresh</option>
+        <option value="5" selected>Alle 5 Min</option>
+        <option value="15">Alle 15 Min</option>
+        <option value="30">Alle 30 Min</option>
+      </select>
+      <button class="btn btn--gold" id="refreshBtn">Aktualisieren</button>
+    </div>
+  </div>
+
+  <div class="rank-wrap" id="rankWrap">
+    <div class="rank-head"><span>Coin</span><span>Signal</span><span style="text-align:right">Score</span></div>
+    <div id="rankBody"></div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="emptyState" style="display:none;">Watchlist leer — füge oben einen Coin hinzu.</div>
+
+  </div><!-- /tab-markets part 2 -->
+
+  <div class="tab-page" data-tab="settings" style="display:none;">
+
+  <div class="discover-section">
+    <div class="discover-head">
+      <div>
+        <h2>🔗 Watcher-Verbindung</h2>
+        <p>Verbindet die App mit deinem GitHub-Watcher-Repo — zeigt Briefing und Track Record direkt hier statt in separaten Dateien.</p>
+      </div>
+    </div>
+    <div class="pt-config">
+      <label for="watcherRepoInput">GitHub-Repo (Benutzername/Repo-Name)</label>
+      <input type="text" id="watcherRepoInput" placeholder="dein-name/signalstation-watcher" style="flex:1;max-width:220px;background:var(--panel-sunken);border:1px solid var(--hairline);border-radius:7px;padding:8px 10px;color:var(--text);font-family:var(--font-mono);font-size:12.5px;outline:none;">
+    </div>
+    <div class="field-hint">Erfordert ein <strong style="color:var(--text)">öffentliches</strong> Repo (raw.githubusercontent.com braucht keinen Zugriffsschlüssel für öffentliche Dateien — nur Kennzahlen/Konfiguration sind sichtbar, deine Secrets/API-Keys bleiben immer privat). Branch wird als „main" angenommen.</div>
+  </div>
+
+  <div class="install-row">
+    <span class="ico">📲</span>
+    <div><strong style="color:var(--text)">Als App installieren:</strong> Teilen-Symbol in Safari → „Zum Home-Bildschirm" → dann startet die Seite im Vollbild wie eine echte App, ohne Browserleiste.</div>
+  </div>
+
+  <div class="method" id="methodBox">
+    <div class="method__head" id="methodHead"><span>Methodik im Detail</span><span class="method__chevron">▾</span></div>
+    <div class="method__body">
+      <div class="method__body-inner">
+        <h4>Conviction-Score (0–100)</h4>
+        Gewichteter Score aus fünf Faktoren, jeder auf einer Skala von −2 bis +2, gewichtet summiert und auf 0–100 normiert:
+        <ul>
+          <li><strong>Trend (25%)</strong> — Kurs vs. SMA20/50/100-Stack plus MACD(12,26,9)-Crossover der letzten 3 Tage</li>
+          <li><strong>Momentum (20%)</strong> — Wilder-RSI(14) plus einfache Bullish-/Bearish-Divergenz</li>
+          <li><strong>Bollinger-Position (15%)</strong> — %B relativ zum 20-Tage-Band (2 Std.-Abw.)</li>
+          <li><strong>Relative Stärke vs. BTC (25%)</strong> — 30-Tage-Rendite Coin minus 30-Tage-Rendite Bitcoin</li>
+          <li><strong>Volumen (15%)</strong> — jüngstes Tagesvolumen vs. 30-Tage-Durchschnitt</li>
+        </ul>
+        Score ≥ 65 → 🟢 Kaufsignal · 40–64 → 🟡 Beobachten · &lt; 40 → 🔴 Meiden.
+        <h4>Wie der Marktscan funktioniert</h4>
+        Beim Öffnen (max. 1× pro Stunde automatisch, per "Neu scannen" jederzeit manuell) prüft die App die Top 200 Coins nach Marktkapitalisierung. Ein günstiger Vorfilter aus Momentum, relativer Stärke vs. BTC und Handelsvolumen wählt die 10 aussichtsreichsten Kandidaten. Nur für diese 10 läuft die volle RSI/MACD/Bollinger-Analyse — angezeigt werden die besten 5 mit Score ≥ 55, die nicht schon in deiner Watchlist stehen. Stablecoins und gewrappte Derivate (die nur BTC/ETH nachbilden) sind ausgeschlossen.
+        <h4>Kurzfrist-Score (⚡ Kurzfristig im Fokus)</h4>
+        Nutzt dieselben Kursdaten wie Watchlist und Marktscan — keine zusätzlichen Abrufe. Drei Faktoren, bewusst anders gewichtet als der Haupt-Score, weil es um die nächsten Tage geht statt um Wochen: Volumenschub gegenüber dem 7-Tage-Schnitt (40%), Ausbruch über das 10-Tage-Hoch (35%), Beschleunigung der letzten 24h gegenüber dem jüngsten Tagestempo (25%). Angezeigt ab Score ≥ 60. <strong style="color:var(--watch)">Das ist reines Kurzfrist-Momentum ohne Trend- oder Fundamentalbestätigung — deutlich unzuverlässiger als der Haupt-Score und nur für sehr kleine, spekulative Positionsgrößen gedacht.</strong>
+        <h4>Probeversuche</h4>
+        Simuliert eine Position zum aktuellen Kurs mit dem eingestellten Standardbetrag — es fließt kein echtes Geld. Beim Schließen wird der dann aktuelle Kurs als Ausstieg festgehalten und die Rendite dauerhaft in der Historie gespeichert. So lässt sich über Zeit prüfen, ob die Signale hier tatsächlich funktioniert hätten. Alle Daten bleiben nur lokal auf diesem Gerät.
+        <h4>Bitcoin- und Altcoin-Anteil am Gesamtvermögen</h4>
+        Ein bewusst eingebauter Warnhinweis, keine harte Sperre: Trage dein gesamtes investierbares Vermögen und zwei getrennte Obergrenzen ein, die App zeigt dir den jeweiligen Anteil, den deine offenen Probeversuche daran ausmachen, und warnt bei Überschreitung. Zwei getrennte Grenzen statt einer gemeinsamen, weil Bitcoin und Altcoins im eigenen Backtest kategorial unterschiedlich abschnitten (Bitcoin ca. −43%, Altcoins ca. −63% bis −80% im selben Zeitraum) — eine einzelne "Krypto"-Grenze würde diesen Unterschied verschleiern. Weder Krypto noch Bitcoin erwirtschaften Cashflow oder Dividende — der Wert hängt vollständig davon ab, was der nächste Käufer zu zahlen bereit ist. <strong style="color:var(--watch)">Basiert auf den Notional-Beträgen deiner Probeversuche, nicht auf echten Depot-/Wallet-Daten — die App kennt dein tatsächliches Vermögen nicht.</strong>
+        <h4>Bitcoin in der Bewertung</h4>
+        Bitcoin kann nicht sinnvoll relativ zu sich selbst gemessen werden — die "relative Stärke vs. BTC" ist bei Bitcoin selbst immer trivial 0. Statt das stillschweigend als neutralen Score-Beitrag zu werten (der 25% Gewicht verschenkt), wird dieser Faktor bei Bitcoin ausgelassen und sein Gewicht proportional auf die anderen vier Faktoren umverteilt. Bitcoin ist dadurch jetzt auch Teil des Marktscans, nicht mehr ausgeschlossen.
+        <h4>Wenn mal ein Fehler erscheint</h4>
+        Die kostenlose CoinGecko-API limitiert Anfragen. Bei einem Fehler versucht die Seite automatisch einen Retry; bleibt er bestehen, zeigt die Meldung oben den genauen Grund (Rate-Limit, Netzwerk, Serverfehler) — und bereits geladene Karten bleiben sichtbar, statt zu verschwinden.
+        <h4>Watcher-Verbindung</h4>
+        Zeigt Briefing und Track Record aus deinem GitHub-Watcher-Repo direkt hier an, statt dass du GitHub separat aufsuchen musst — beide werden per <code>fetch()</code> von raw.githubusercontent.com geladen, das erfordert ein öffentliches Repo. Sichtbar sind dabei nur Kennzahlen und die `config.yml`-Einstellungen (welche Titel beobachtet werden, Schwellenwerte) — API-Keys und Secrets bleiben immer privat, die liegen nie im Repo-Inhalt, sondern in GitHub Actions Secrets.
+        <h4>Bekannte Limitierungen</h4>
+        <ul>
+          <li>Keine echten OHLC-Kerzen — Bollinger/RSI/MACD basieren auf Schlusskursen</li>
+          <li>Kein Elliott-Wellen-Modell</li>
+          <li>Faktorgewichtung ist eine begründete, aber nicht empirisch über mehrere Jahre zurückgetestete Heuristik</li>
+          <li>Der Kurzfrist-Score ist naturgemäß noisy — kurzfristige Preisbewegungen sind zu einem großen Teil Zufall</li>
+          <li>Probeversuche sind eine Simulation ohne Slippage, Gebühren oder Ausführungsverzögerung — reale Ergebnisse wären tendenziell schlechter</li>
+          <li>Keine Fundamentaldaten — der Score bewertet ausschließlich Kursverhalten, nicht was ein Coin oder ein Unternehmen wert ist</li>
+        </ul>
+        Datenquellen: CoinGecko (Kurse, Historie, Volumen), Alternative.me (Fear &amp; Greed Index). Deine Watchlist wird nur lokal auf diesem Gerät gespeichert (localStorage) — nirgendwo hochgeladen.
+      </div>
+    </div>
+  </div>
+
+  <p class="disclaimer">Keine Anlageberatung. Dieses Tool ist ein regelbasierter technischer Filter auf Basis öffentlicher Marktdaten — er ersetzt keine fundamentale Prüfung und keine eigene Entscheidung. Kryptowerte sind hochvolatil; Kapitalverlust bis zum Totalverlust ist möglich.</p>
+
+  </div><!-- /tab-settings -->
+
+</div>
+
+<nav class="tabbar" id="tabbar">
+  <button class="tabbar__btn active" data-tab-target="home"><span class="icon">🏠</span><span>Heute</span></button>
+  <button class="tabbar__btn" data-tab-target="markets"><span class="icon">🔍</span><span>Märkte</span></button>
+  <button class="tabbar__btn" data-tab-target="portfolio"><span class="icon">📊</span><span>Portfolio</span></button>
+  <button class="tabbar__btn" data-tab-target="settings"><span class="icon">⚙️</span><span>Mehr</span></button>
+</nav>
+
+<script>
+(function(){
+  const CG = 'https://api.coingecko.com/api/v3';
+  const FNG = 'https://api.alternative.me/fng/?limit=1';
+  const DEFAULT_WATCHLIST = ['litecoin','polkadot','chainlink','polygon-ecosystem-token'];
+  const VS = 'eur';
+  const HISTORY_DAYS = 150;
+  const AVATAR_PALETTE = ['#3B4252','#4C566A','#434C5E','#3E4451','#455066','#3A3F4B','#42536B'];
+
+  let watchlist = [...DEFAULT_WATCHLIST];
+  let coinData = {};
+  let coinHistory = {};
+  let computedMetrics = {};
+  let prevSignal = {};
+  let refreshTimer = null;
+  let isRefreshing = false;
+  let btcClosesCache = null;
+
+  const grid = document.getElementById('grid');
+  const emptyState = document.getElementById('emptyState');
+  const errorBanner = document.getElementById('errorBanner');
+  const lastUpdatedEl = document.getElementById('lastUpdated');
+  const searchInput = document.getElementById('searchInput');
+  const suggestionsBox = document.getElementById('suggestions');
+  const intervalSelect = document.getElementById('intervalSelect');
+  const refreshBtn = document.getElementById('refreshBtn');
+  const methodBox = document.getElementById('methodBox');
+  const methodHead = document.getElementById('methodHead');
+  const progressLine = document.getElementById('progressLine');
+  const progressFill = document.getElementById('progressFill');
+  const progressLabel = document.getElementById('progressLabel');
+  const rankWrap = document.getElementById('rankWrap');
+  const rankBody = document.getElementById('rankBody');
+  const discoveryGrid = document.getElementById('discoveryGrid');
+  const discoveryEmpty = document.getElementById('discoveryEmpty');
+  const discoverySubtitle = document.getElementById('discoverySubtitle');
+  const discoveryErrorBanner = document.getElementById('discoveryErrorBanner');
+  const discoveryProgressLine = document.getElementById('discoveryProgressLine');
+  const discoveryProgressFill = document.getElementById('discoveryProgressFill');
+  const discoveryProgressLabel = document.getElementById('discoveryProgressLabel');
+  const rescanBtn = document.getElementById('rescanBtn');
+  const watcherRepoInput = document.getElementById('watcherRepoInput');
+  const briefingSection = document.getElementById('briefingSection');
+  const briefingSubtitle = document.getElementById('briefingSubtitle');
+  const briefingGrid = document.getElementById('briefingGrid');
+  const briefingEmpty = document.getElementById('briefingEmpty');
+  const stockFocusWrap = document.getElementById('stockFocusWrap');
+  const stockFocusGrid = document.getElementById('stockFocusGrid');
+  const trackRecordSection = document.getElementById('trackRecordSection');
+  const trackRecordSubtitle = document.getElementById('trackRecordSubtitle');
+  const trackRecordBody = document.getElementById('trackRecordBody');
+  const homeWelcome = document.getElementById('homeWelcome');
+
+  function updateHomeWelcome(){
+    const anyVisible = briefingSection.style.display !== 'none' || trackRecordSection.style.display !== 'none';
+    homeWelcome.style.display = anyVisible ? 'none' : 'block';
+  }
+
+  let discoveryIds = [];
+  let isScanning = false;
+  const DISCOVERY_UNIVERSE_SIZE = 200;
+  const DISCOVERY_SHORTLIST_SIZE = 10;
+  const DISCOVERY_MAX_RESULTS = 5;
+  const DISCOVERY_MIN_SCORE = 55;
+  const DISCOVERY_STALE_MINUTES = 60;
+  // Stablecoins (no meaningful signal) and wrapped/derivative tokens that just mirror
+  // BTC/ETH (redundant with those themselves) — excluded from the discovery universe.
+  const DISCOVERY_EXCLUDE = new Set([
+    'tether','usd-coin','binance-usd','dai','true-usd','usdd','frax','first-digital-usd',
+    'paypal-usd','ethena-usde','usual-usd','gemini-dollar','pax-dollar','fdusd',
+    'terrausd','stasis-eurs','wrapped-steth','weth','staked-ether','wrapped-bitcoin',
+    'coinbase-wrapped-btc','wrapped-eeth'
+  ]);
+
+  // ===================== SHORT-TERM + PAPER-TRADE STATE =====================
+  const shortTermSection = document.getElementById('shortTermSection');
+  const shortTermGrid = document.getElementById('shortTermGrid');
+  const ptDefaultInput = document.getElementById('ptDefaultInput');
+  const portfolioTotalInput = document.getElementById('portfolioTotalInput');
+  const portfolioBtcCapInput = document.getElementById('portfolioBtcCapInput');
+  const portfolioAltCapInput = document.getElementById('portfolioAltCapInput');
+  const portfolioBtcCapBar = document.getElementById('portfolioBtcCapBar');
+  const portfolioAltCapBar = document.getElementById('portfolioAltCapBar');
+  const ptSummary = document.getElementById('ptSummary');
+  const ptOpenList = document.getElementById('ptOpenList');
+  const ptEmpty = document.getElementById('ptEmpty');
+  const ptHistoryToggle = document.getElementById('ptHistoryToggle');
+  const ptHistoryLabel = document.getElementById('ptHistoryLabel');
+  const ptClosedList = document.getElementById('ptClosedList');
+
+  const SHORTTERM_MIN_SCORE = 60;
+  const SHORTTERM_MAX_RESULTS = 5;
+  let paperTrades = [];
+  let watcherRepo = '';  // "benutzername/repo" -- verbindet die App mit den Watcher-JSON-Dateien auf GitHub
+  let ptDefaultNotional = 100;
+  let portfolioTotal = 0;      // 0 = Feature deaktiviert, kein Gesamtvermögen hinterlegt
+  // Zwei getrennte Grenzen statt einer: Bitcoin und Altcoins sind kategorial unterschiedliches
+  // Risiko (siehe Backtest: Bitcoin -43% vs. Altcoins -63% bis -80% im selben Zeitraum) --
+  // eine gemeinsame "Krypto"-Grenze würde diesen Unterschied verschleiern.
+  let portfolioBtcCapPct = 25;
+  let portfolioAltCapPct = 5;
+
+  methodHead.addEventListener('click', () => methodBox.classList.toggle('open'));
+
+  function showError(msg){ errorBanner.innerHTML = '<strong>Es gab Probleme beim Laden:</strong>' + msg; errorBanner.classList.add('show'); }
+  function clearError(){ errorBanner.classList.remove('show'); errorBanner.innerHTML=''; }
+  function sleep(ms){ return new Promise(r=>setTimeout(r,ms)); }
+  function average(arr){ return arr.reduce((a,b)=>a+b,0)/arr.length; }
+  function argmin(arr){ let mi=0; for(let i=1;i<arr.length;i++){ if(arr[i]<arr[mi]) mi=i; } return mi; }
+  function argmax(arr){ let mi=0; for(let i=1;i<arr.length;i++){ if(arr[i]>arr[mi]) mi=i; } return mi; }
+
+  function fmtPrice(n){
+    if(n===undefined||n===null||isNaN(n)) return '–';
+    let decimals = 2;
+    if(n < 1) decimals = 4; else if(n < 10) decimals = 3;
+    return '€' + n.toLocaleString('de-DE',{minimumFractionDigits:decimals,maximumFractionDigits:decimals});
+  }
+  function fmtPct(n){
+    if(n===undefined||n===null||isNaN(n)) return '–';
+    return (n>=0?'+':'') + n.toFixed(2) + '%';
+  }
+  // Escapes any string that originates from the CoinGecko API (coin names, symbols, ids,
+  // image URLs) before it's inserted via innerHTML. CoinGecko lists thousands of
+  // uncurated tokens — a coin with a crafted name/symbol could otherwise inject
+  // arbitrary HTML/JS into this page (stored/reflected XSS via the search box, the
+  // discovery scan, or the watchlist itself). Every dynamic string in every innerHTML
+  // template below is wrapped in this.
+  function esc(str){
+    if(str===null||str===undefined) return '';
+    return String(str)
+      .replace(/&/g,'&amp;')
+      .replace(/</g,'&lt;')
+      .replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;')
+      .replace(/'/g,'&#39;');
+  }
+  function avatarColor(sym){
+    let sum=0; for(let i=0;i<sym.length;i++) sum+=sym.charCodeAt(i);
+    return AVATAR_PALETTE[sum % AVATAR_PALETTE.length];
+  }
+  function avatarHtml(symbol, image){
+    const letter = esc((symbol||'?').charAt(0).toUpperCase());
+    const bg = avatarColor(symbol||'x');
+    return `<span class="avatar" style="background:${bg}">${letter}<img src="${esc(image)}" alt="" onerror="this.remove()"></span>`;
+  }
+
+  // ===================== STORAGE (plain localStorage — this is a real hosted page, not a Claude artifact) =====================
+  function loadWatchlist(){
+    try{
+      const raw = localStorage.getItem('signalstation-watchlist');
+      if(raw){ const parsed = JSON.parse(raw); if(Array.isArray(parsed) && parsed.length) watchlist = parsed; }
+    }catch(e){}
+  }
+  function saveWatchlist(){
+    try{ localStorage.setItem('signalstation-watchlist', JSON.stringify(watchlist)); }
+    catch(e){ console.warn('Watchlist nicht gespeichert', e); }
+  }
+
+  function loadPaperTrades(){
+    try{
+      const raw = localStorage.getItem('signalstation-papertrades');
+      if(raw){ const parsed = JSON.parse(raw); if(Array.isArray(parsed)) paperTrades = parsed; }
+    }catch(e){}
+    try{
+      const raw = localStorage.getItem('signalstation-pt-default');
+      if(raw){ const n = parseFloat(raw); if(!isNaN(n) && n>0) ptDefaultNotional = n; }
+    }catch(e){}
+    try{
+      const raw = localStorage.getItem('signalstation-portfolio-total');
+      if(raw){ const n = parseFloat(raw); if(!isNaN(n) && n>=0) portfolioTotal = n; }
+    }catch(e){}
+    try{
+      const raw = localStorage.getItem('signalstation-portfolio-btc-cap');
+      if(raw){ const n = parseFloat(raw); if(!isNaN(n) && n>0) portfolioBtcCapPct = n; }
+    }catch(e){}
+    try{
+      const raw = localStorage.getItem('signalstation-portfolio-alt-cap');
+      if(raw){ const n = parseFloat(raw); if(!isNaN(n) && n>0) portfolioAltCapPct = n; }
+    }catch(e){}
+    try{
+      watcherRepo = localStorage.getItem('signalstation-watcher-repo') || '';
+    }catch(e){}
+    watcherRepoInput.value = watcherRepo;
+    ptDefaultInput.value = ptDefaultNotional;
+    if(portfolioTotal>0) portfolioTotalInput.value = portfolioTotal;
+    portfolioBtcCapInput.value = portfolioBtcCapPct;
+    portfolioAltCapInput.value = portfolioAltCapPct;
+  }
+  function savePaperTrades(){
+    try{ localStorage.setItem('signalstation-papertrades', JSON.stringify(paperTrades)); }
+    catch(e){ console.warn('Probeversuche nicht gespeichert', e); }
+  }
+  function savePtDefault(){
+    try{ localStorage.setItem('signalstation-pt-default', String(ptDefaultNotional)); }
+    catch(e){}
+  }
+  function savePortfolioSettings(){
+    try{
+      localStorage.setItem('signalstation-portfolio-total', String(portfolioTotal));
+      localStorage.setItem('signalstation-portfolio-btc-cap', String(portfolioBtcCapPct));
+      localStorage.setItem('signalstation-portfolio-alt-cap', String(portfolioAltCapPct));
+    }catch(e){}
+  }
+
+  // ===================== TECHNICAL PRIMITIVES (unit-tested, unchanged) =====================
+  function computeSMA(closes, period){ if(closes.length < period) return null; return average(closes.slice(closes.length-period)); }
+
+  function computeRSISeries(closes, period){
+    const n = closes.length; const rsi = new Array(n).fill(null);
+    if(n < period+1) return rsi;
+    let gains=0, losses=0;
+    for(let i=1;i<=period;i++){ const diff=closes[i]-closes[i-1]; if(diff>=0) gains+=diff; else losses-=diff; }
+    let avgGain=gains/period, avgLoss=losses/period;
+    rsi[period] = avgLoss===0?100:100-(100/(1+avgGain/avgLoss));
+    for(let i=period+1;i<n;i++){
+      const diff=closes[i]-closes[i-1]; const gain=diff>0?diff:0, loss=diff<0?-diff:0;
+      avgGain=(avgGain*(period-1)+gain)/period; avgLoss=(avgLoss*(period-1)+loss)/period;
+      rsi[i]=avgLoss===0?100:100-(100/(1+avgGain/avgLoss));
+    }
+    return rsi;
+  }
+  function computeEMASeries(closes, period){
+    const n=closes.length; const ema=new Array(n).fill(null);
+    if(n<period) return ema;
+    const seed=average(closes.slice(0,period)); ema[period-1]=seed;
+    const k=2/(period+1);
+    for(let i=period;i<n;i++){ ema[i]=closes[i]*k+ema[i-1]*(1-k); }
+    return ema;
+  }
+  function computeMACD(closes){
+    if(closes.length<45) return null;
+    const ema12=computeEMASeries(closes,12), ema26=computeEMASeries(closes,26);
+    const startIdx=25; const macdRaw=[];
+    for(let i=startIdx;i<closes.length;i++){ macdRaw.push(ema12[i]-ema26[i]); }
+    const signalRaw=computeEMASeries(macdRaw,9);
+    const macdLine=new Array(closes.length).fill(null), signalLine=new Array(closes.length).fill(null), hist=new Array(closes.length).fill(null);
+    for(let i=0;i<macdRaw.length;i++){
+      macdLine[startIdx+i]=macdRaw[i];
+      if(signalRaw[i]!==null){ signalLine[startIdx+i]=signalRaw[i]; hist[startIdx+i]=macdRaw[i]-signalRaw[i]; }
+    }
+    return {macdLine, signalLine, hist};
+  }
+  function computeBollinger(closes, period, mult){
+    if(closes.length<period) return null;
+    const slice=closes.slice(-period); const mean=average(slice);
+    const variance=average(slice.map(v=>Math.pow(v-mean,2))); const sd=Math.sqrt(variance);
+    return {mean, sd, upper:mean+mult*sd, lower:mean-mult*sd};
+  }
+  function computeRealizedVol(closes, window){
+    if(closes.length<window+1) return null;
+    const rets=[]; for(let i=closes.length-window;i<closes.length;i++){ rets.push(Math.log(closes[i]/closes[i-1])); }
+    const mean=average(rets); const variance=average(rets.map(r=>Math.pow(r-mean,2)));
+    return Math.sqrt(variance)*Math.sqrt(365)*100;
+  }
+  function resampleWeekly(closes){ const weekly=[]; for(let i=closes.length-1;i>=0;i-=7){ weekly.unshift(closes[i]); } return weekly; }
+  function detectDivergence(closes, rsiSeries){
+    const n=closes.length; if(n<30) return {bullish:false, bearish:false};
+    const priceWindow=closes.slice(n-30), rsiWindow=rsiSeries.slice(n-30);
+    const half=15; const p1=priceWindow.slice(0,half), p2=priceWindow.slice(half), r1=rsiWindow.slice(0,half), r2=rsiWindow.slice(half);
+    const lo1=argmin(p1), lo2=argmin(p2), hi1=argmax(p1), hi2=argmax(p2);
+    let bullish=false, bearish=false;
+    if(r1[lo1]!==null && r2[lo2]!==null && p2[lo2]<p1[lo1] && r2[lo2]>r1[lo1]) bullish=true;
+    if(r1[hi1]!==null && r2[hi2]!==null && p2[hi2]>p1[hi1] && r2[hi2]<r1[hi1]) bearish=true;
+    return {bullish, bearish};
+  }
+  function marketPhase(price, sma20, sma50, sma100){
+    if(sma20===null||sma50===null) return 'unklar (kurze Historie)';
+    if(sma100!==null){
+      if(price>sma20 && sma20>sma50 && sma50>sma100) return 'Aufwärtstrend (stark)';
+      if(price<sma50 && sma50<sma100) return 'Abwärtstrend (stark)';
+    }
+    if(price>sma50) return 'Aufwärtstrend (moderat)';
+    if(price<sma50) return 'Abwärtstrend (moderat)';
+    return 'Seitwärts';
+  }
+  function trendScore(price, sma20, sma50, sma100, macd){
+    let s = 0;
+    if(sma20!==null && sma50!==null && sma100!==null){
+      if(price>sma20 && sma20>sma50 && sma50>sma100) s = 2;
+      else if(price>sma50) s = 1;
+      else if(price<sma50 && sma50<sma100) s = -2;
+      else if(price<sma50) s = -1;
+    } else if(sma20!==null && sma50!==null){
+      s = price>sma50 ? 1 : (price<sma50 ? -1 : 0);
+    }
+    if(macd && macd.hist){
+      const h = macd.hist, n = h.length;
+      let bullCross=false, bearCross=false;
+      for(let i=Math.max(1,n-3);i<n;i++){
+        if(h[i-1]===null || h[i]===null) continue;
+        if(h[i-1]<=0 && h[i]>0) bullCross=true;
+        if(h[i-1]>=0 && h[i]<0) bearCross=true;
+      }
+      if(bullCross) s = Math.min(2, s+1);
+      if(bearCross) s = Math.max(-2, s-1);
+    }
+    return s;
+  }
+  function momentumScore(rsiLatest, divergence){
+    let s = 0;
+    if(rsiLatest!==null){
+      if(rsiLatest<30) s=2; else if(rsiLatest<40) s=1;
+      else if(rsiLatest>70) s=-2; else if(rsiLatest>60) s=-1;
+    }
+    if(divergence.bullish) s = Math.min(2, s+1);
+    if(divergence.bearish) s = Math.max(-2, s-1);
+    return s;
+  }
+  function volPositionScore(percentB){
+    if(percentB===null) return 0;
+    if(percentB<0) return 2;
+    if(percentB<0.2) return 1;
+    if(percentB>1) return -2;
+    if(percentB>0.8) return -1;
+    return 0;
+  }
+  function relStrengthScore(rs){
+    if(rs===null) return 0;
+    if(rs>10) return 2; if(rs>3) return 1;
+    if(rs<-10) return -2; if(rs<-3) return -1;
+    return 0;
+  }
+  function volumeScore(ratio, chg24h){
+    if(ratio===null) return 0;
+    if(ratio>1.5 && chg24h!==null && chg24h>0) return 2;
+    if(ratio>1.2) return 1;
+    if(ratio<0.7) return -1;
+    return 0;
+  }
+
+  function computeAllMetrics(id, market, hist, btcCloses){
+    if(!market) return {insufficient:true, reason:'Keine Marktdaten erhalten'};
+    if(!hist || hist.error || !hist.closes || hist.closes.length < 30){
+      return {insufficient:true, reason:'Zu wenig Kurshistorie für eine verlässliche Analyse'};
+    }
+    const closes = hist.closes;
+    const volumes = hist.volumes || [];
+    const price = market.current_price;
+    const chg24h = market.price_change_percentage_24h_in_currency;
+    const chg7d = market.price_change_percentage_7d_in_currency;
+
+    const sma20 = computeSMA(closes,20);
+    const sma50 = computeSMA(closes,50);
+    const sma100 = closes.length>=100 ? computeSMA(closes,100) : null;
+
+    const rsiSeries = computeRSISeries(closes,14);
+    const rsiLatest = rsiSeries[rsiSeries.length-1];
+
+    const macd = computeMACD(closes);
+    const bb = computeBollinger(closes,20,2);
+    // bei bb.upper === bb.lower (Standardabweichung 0, z.B. eine komplett flache Kursreihe)
+    // bleibt percentB bewusst null statt still zu Infinity/NaN zu werden (0/0-Division).
+    const percentB = (bb && (bb.upper - bb.lower) > 0) ? (price-bb.lower)/(bb.upper-bb.lower) : null;
+
+    const divergence = detectDivergence(closes, rsiSeries);
+    const vol30 = computeRealizedVol(closes,20);
+
+    // Bitcoin kann nicht sinnvoll relativ zu sich selbst gemessen werden -- die relative
+    // Staerke ist bei BTC per Definition immer 0, ein bedeutungsloser Faktor. Statt das
+    // stillschweigend als neutralen Score-Beitrag durchlaufen zu lassen (der die 25%-
+    // Gewichtung effektiv verschenkt), wird der Faktor bei BTC explizit ausgelassen und
+    // sein Gewicht auf die anderen vier Faktoren umverteilt.
+    const isSelfBenchmark = (id === 'bitcoin');
+
+    let rs = null;
+    if(!isSelfBenchmark && btcCloses && btcCloses.length>=31 && closes.length>=31){
+      const coinRet = (closes[closes.length-1]/closes[closes.length-31]-1)*100;
+      const btcRet = (btcCloses[btcCloses.length-1]/btcCloses[btcCloses.length-31]-1)*100;
+      rs = coinRet - btcRet;
+    }
+
+    let volRatio = null;
+    if(volumes.length>=31){
+      const latestVol = volumes[volumes.length-2];
+      const avgVol = average(volumes.slice(volumes.length-31, volumes.length-1));
+      volRatio = (avgVol>0 && latestVol!==undefined) ? latestVol/avgVol : null;
+    }
+
+    const weekly = resampleWeekly(closes);
+    const weeklySma10 = weekly.length>=10 ? computeSMA(weekly,10) : null;
+    const weeklyTrend = weeklySma10!==null ? (weekly[weekly.length-1]>weeklySma10 ? 'bullish' : 'bearish') : null;
+
+    const phase = marketPhase(price, sma20, sma50, sma100);
+
+    const tScore = trendScore(price, sma20, sma50, sma100, macd);
+    const mScore = momentumScore(rsiLatest, divergence);
+    const vScore = volPositionScore(percentB);
+    const rScore = isSelfBenchmark ? null : relStrengthScore(rs);
+    const volScore = volumeScore(volRatio, chg24h);
+
+    let weighted;
+    if(isSelfBenchmark){
+      // 0.25 Gewicht der rel. Staerke proportional auf die verbleibenden vier verteilt
+      // (0.25/0.75, 0.20/0.75, 0.15/0.75, 0.15/0.75 -- Summe weiterhin exakt 1.0)
+      weighted = tScore*(0.25/0.75) + mScore*(0.20/0.75) + vScore*(0.15/0.75) + volScore*(0.15/0.75);
+    } else {
+      weighted = tScore*0.25 + mScore*0.20 + vScore*0.15 + rScore*0.25 + volScore*0.15;
+    }
+    const conviction = Math.round(((weighted+2)/4)*100);
+
+    let label, cls;
+    if(conviction>=65){label='Kaufsignal';cls='buy';}
+    else if(conviction>=40){label='Beobachten';cls='watch';}
+    else{label='Meiden';cls='avoid';}
+
+    const reasons = [];
+    if(rsiLatest!==null){
+      if(rsiLatest<30) reasons.push({t:`RSI extrem überverkauft (${rsiLatest.toFixed(0)})`,pos:true});
+      else if(rsiLatest<40) reasons.push({t:`RSI überverkauft (${rsiLatest.toFixed(0)})`,pos:true});
+      else if(rsiLatest>70) reasons.push({t:`RSI überkauft (${rsiLatest.toFixed(0)})`,pos:false});
+      else if(rsiLatest>60) reasons.push({t:`RSI erhöht (${rsiLatest.toFixed(0)})`,pos:false});
+    }
+    if(divergence.bullish) reasons.push({t:'bullische RSI-Divergenz',pos:true});
+    if(divergence.bearish) reasons.push({t:'bärische RSI-Divergenz',pos:false});
+    if(percentB!==null){
+      if(percentB<0) reasons.push({t:'unter unterem Bollinger-Band',pos:true});
+      else if(percentB>1) reasons.push({t:'über oberem Bollinger-Band',pos:false});
+    }
+    if(macd && macd.hist){
+      const h=macd.hist, n=h.length;
+      for(let i=Math.max(1,n-3);i<n;i++){
+        if(h[i-1]===null||h[i]===null) continue;
+        if(h[i-1]<=0 && h[i]>0) reasons.push({t:'MACD bullischer Crossover',pos:true});
+        if(h[i-1]>=0 && h[i]<0) reasons.push({t:'MACD bärischer Crossover',pos:false});
+      }
+    }
+    if(rs!==null){
+      if(rs>10) reasons.push({t:`starke rel. Stärke vs. BTC (+${rs.toFixed(1)}pp)`,pos:true});
+      else if(rs<-10) reasons.push({t:`schwache rel. Stärke vs. BTC (${rs.toFixed(1)}pp)`,pos:false});
+    }
+    if(volRatio!==null){
+      if(volRatio>1.5) reasons.push({t:'Volumen deutlich über Schnitt',pos:true});
+      else if(volRatio<0.7) reasons.push({t:'Volumen unterdurchschnittlich',pos:false});
+    }
+    if(weeklyTrend && ((cls==='buy' && weeklyTrend==='bearish') || (cls==='avoid' && weeklyTrend==='bullish'))){
+      reasons.push({t:`Wochentrend gegenläufig (${weeklyTrend==='bullish'?'bullisch':'bärisch'})`, pos:false, warn:true});
+    }
+
+    const low90 = Math.min(...closes.slice(-90));
+    const stopLoss = low90 * 0.98;
+    let volBand, maxPosition;
+    if(vol30===null){ volBand='n/a'; maxPosition=null; }
+    else if(vol30<50){ volBand='niedrig'; maxPosition=5; }
+    else if(vol30<100){ volBand='mittel'; maxPosition=2.5; }
+    else { volBand='hoch'; maxPosition=1; }
+
+    return {
+      insufficient:false, price, chg24h, chg7d, sma20, sma50, sma100, rsiLatest, percentB,
+      divergence, vol30, rs, volRatio, weeklyTrend, phase,
+      tScore, mScore, vScore, rScore, volScore, weighted, conviction, label, cls, reasons,
+      low90, stopLoss, volBand, maxPosition, historyDays: closes.length
+    };
+  }
+
+  // ===================== SHORT-TERM "EXPLOSIVE MOVER" SCORE (unit-tested) =====================
+  // Reuses the same closes/volumes already fetched for the main engine — no extra API calls.
+  // Deliberately a noisier, higher-risk, shorter-horizon signal than the main engine.
+  function computeShortTermScore(closes, volumes){
+    if(!closes || !volumes || closes.length < 15 || volumes.length < 15) return null;
+
+    const price = closes[closes.length-1];
+    const price1dAgo = closes[closes.length-2];
+    const chg24h = (price/price1dAgo - 1) * 100;
+
+    const vol7dAvg = average(volumes.slice(-8, -1));
+    const volToday = volumes[volumes.length-1];
+    const volRatio = vol7dAvg > 0 ? volToday / vol7dAvg : null;
+
+    const priorHigh10 = Math.max(...closes.slice(-11, -1));
+    const breakoutPct = ((price - priorHigh10) / priorHigh10) * 100;
+
+    const recentDailyChanges = [];
+    for(let i = closes.length-6; i < closes.length-1; i++){
+      recentDailyChanges.push((closes[i]/closes[i-1] - 1) * 100);
+    }
+    const avgDailyPace = average(recentDailyChanges);
+    const accelDiff = chg24h - avgDailyPace;
+
+    let volScore = 0;
+    if(volRatio !== null){
+      if(volRatio > 3) volScore = 2;
+      else if(volRatio > 1.8) volScore = 1;
+      else if(volRatio < 0.6) volScore = -1;
+    }
+
+    let breakoutScore = 0;
+    if(breakoutPct > 5) breakoutScore = 2;
+    else if(breakoutPct > 0) breakoutScore = 1;
+    else if(breakoutPct > -1.5) breakoutScore = 0;
+    else breakoutScore = -1;
+
+    let accelScore = 0;
+    if(accelDiff > 3) accelScore = 2;
+    else if(accelDiff > 1) accelScore = 1;
+    else if(accelDiff < -2) accelScore = -1;
+
+    const weighted = volScore*0.40 + breakoutScore*0.35 + accelScore*0.25;
+    const score = Math.round(((weighted+2)/4)*100);
+
+    return {score, volRatio, breakoutPct, accelDiff, volScore, breakoutScore, accelScore, chg24h};
+  }
+
+  // ===================== PAPER TRADE HELPERS (unit-tested) =====================
+  function paperTradePnl(entryPrice, currentPrice, notionalEur){
+    if(entryPrice===null || entryPrice===undefined || entryPrice<=0 || currentPrice===null || currentPrice===undefined){
+      return {pnlPct:null, pnlEur:null};
+    }
+    const pnlPct = (currentPrice/entryPrice - 1) * 100;
+    const pnlEur = notionalEur * (pnlPct/100);
+    return {pnlPct, pnlEur};
+  }
+
+  function summarizePaperTrades(trades){
+    const closedT = trades.filter(t=>t.status==='closed');
+    const openT = trades.filter(t=>t.status==='open');
+    let wins = 0;
+    let totalReturnPct = 0;
+    closedT.forEach(t=>{
+      const {pnlPct} = paperTradePnl(t.entryPrice, t.closePrice, t.notionalEur);
+      if(pnlPct!==null){ totalReturnPct += pnlPct; if(pnlPct>0) wins++; }
+    });
+    const winRate = closedT.length ? (wins/closedT.length)*100 : null;
+    const avgReturn = closedT.length ? totalReturnPct/closedT.length : null;
+    return {openCount:openT.length, closedCount:closedT.length, winRate, avgReturn};
+  }
+
+  function buildSparkline(closes){
+    if(!closes || closes.length<2) return '';
+    const w=300,h=42,pad=3;
+    const min=Math.min(...closes), max=Math.max(...closes);
+    const range=(max-min)||1;
+    const step=(w-pad*2)/(closes.length-1);
+    const pts = closes.map((c,i)=>{
+      const x = pad+i*step;
+      const y = pad + (1-(c-min)/range)*(h-pad*2);
+      return `${x.toFixed(1)},${y.toFixed(1)}`;
+    }).join(' ');
+    const color = closes[closes.length-1]>=closes[0] ? 'var(--buy)' : 'var(--avoid)';
+    return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${color}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+  }
+
+  function bdBar(label, score){
+    if(score===null){
+      return `<div class="bd-row">
+        <span>${label}</span>
+        <div class="bd-track"></div>
+        <span class="bd-val" style="color:var(--text-dim)">n/a</span>
+      </div>`;
+    }
+    const norm = score/2;
+    const pct = Math.abs(norm)*50;
+    const left = norm>=0 ? 50 : 50-pct;
+    const color = score>0 ? 'var(--buy)' : (score<0 ? 'var(--avoid)' : 'var(--text-dim)');
+    return `<div class="bd-row">
+      <span>${label}</span>
+      <div class="bd-track"><div class="bd-fill" style="left:${left}%;width:${pct}%;background:${color};"></div></div>
+      <span class="bd-val" style="color:${color}">${score>0?'+':''}${score.toFixed(1)}</span>
+    </div>`;
+  }
+
+  function renderTape(){
+    const track = document.getElementById('tapeTrack');
+    const withData = watchlist.filter(id=>coinData[id]);
+    if(!withData.length){ track.innerHTML = '<span class="tape__empty">Watchlist leer oder noch keine Daten geladen</span>'; return; }
+    const items = withData.map(id=>{
+      const c = coinData[id];
+      const up = c.price_change_percentage_24h_in_currency>=0;
+      return `<span class="tape__item">
+        <span class="tape__sym">${esc(c.symbol.toUpperCase())}</span>
+        <span class="tape__price">${fmtPrice(c.current_price)}</span>
+        <span class="${up?'tape__delta--up':'tape__delta--down'}">${fmtPct(c.price_change_percentage_24h_in_currency)}</span>
+      </span>`;
+    }).join('');
+    track.innerHTML = items + items;
+  }
+
+  // ===================== WATCHER-VERBINDUNG (Briefing + Track Record aus dem GitHub-Repo) =====================
+  function watcherRawUrl(filename){
+    if(!watcherRepo) return null;
+    const clean = watcherRepo.trim().replace(/^\/+|\/+$/g,'');
+    if(!clean || !clean.includes('/')) return null;
+    return `https://raw.githubusercontent.com/${clean}/main/${filename}`;
+  }
+
+  async function fetchBriefing(){
+    const url = watcherRawUrl('briefing.json');
+    if(!url){ briefingSection.style.display='none'; updateHomeWelcome(); return; }
+    briefingSection.style.display='block';
+    updateHomeWelcome();
+    try{
+      const res = await fetch(url, {cache:'no-store'});
+      if(!res.ok) throw new Error('HTTP '+res.status);
+      const data = await res.json();
+      renderBriefing(data);
+    }catch(e){
+      briefingSubtitle.textContent = 'Konnte briefing.json nicht laden — ist das Repo öffentlich und lief der Briefing-Workflow schon mindestens einmal?';
+      briefingGrid.innerHTML=''; briefingEmpty.style.display='none';
+    }
+  }
+
+  function buildBriefingCard(c){
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.dataset.signal = c.cls;
+    const chipIcon = c.cls==='buy'?'🟢':c.cls==='watch'?'🟡':'🔴';
+    let fundLine = '';
+    if(c.fundamentals && c.fundamentals.pe!=null){
+      fundLine = `<div class="phase-line">KGV ${Number(c.fundamentals.pe).toFixed(1)}`
+                + (c.fundamentals.debt_to_equity!=null ? ` · Verschuldung/EK ${Number(c.fundamentals.debt_to_equity).toFixed(0)}%` : '')
+                + `</div>`;
+    }
+    const narrativeHtml = c.narrative
+      ? `<p style="font-size:12px;color:var(--text-muted);line-height:1.55;margin:9px 0 0;">${esc(c.narrative)}</p>`
+      : '';
+    card.innerHTML = `
+      <div class="card__top">
+        <div class="card__id">${avatarHtml(c.symbol, '')}<div><div class="card__name">${esc(c.name)}${c.kind?`<span class="mode-tag">${esc(c.kind)}</span>`:''}</div><div class="card__sym">${esc(c.symbol)}</div></div></div>
+        <div class="signal-chip signal-chip--${esc(c.cls)}"><span class="signal-chip__score">${c.conviction}</span><span class="signal-chip__label">${chipIcon} ${esc(c.label)}</span></div>
+      </div>
+      <div class="card__price-row"><span class="card__price">${esc(c.currency)}${Number(c.price).toLocaleString('de-DE')}</span></div>
+      <div class="phase-line"><strong>${esc(c.phase||'')}</strong>${c.rsi!=null?' · RSI '+Math.round(c.rsi):''}</div>
+      ${fundLine}
+      ${narrativeHtml}
+    `;
+    return card;
+  }
+
+  function renderBriefing(data){
+    const candidates = data.candidates || [];
+    const stockFocus = data.stock_focus || [];
+    const genDate = data.generated_at ? new Date(data.generated_at).toLocaleString('de-DE') : '–';
+    briefingSubtitle.textContent = `${candidates.length} Kandidat${candidates.length===1?'':'en'} · Stand: ${genDate}`;
+    briefingGrid.innerHTML = '';
+    briefingEmpty.style.display = candidates.length ? 'none' : 'block';
+    candidates.forEach(c=> briefingGrid.appendChild(buildBriefingCard(c)));
+
+    stockFocusWrap.style.display = stockFocus.length ? 'block' : 'none';
+    stockFocusGrid.innerHTML = '';
+    stockFocus.forEach(c=> stockFocusGrid.appendChild(buildBriefingCard({...c, kind:null})));
+  }
+
+  async function fetchTrackRecord(){
+    const url = watcherRawUrl('backtest_summary.json');
+    if(!url){ trackRecordSection.style.display='none'; updateHomeWelcome(); return; }
+    trackRecordSection.style.display='block';
+    updateHomeWelcome();
+    try{
+      const res = await fetch(url, {cache:'no-store'});
+      if(!res.ok) throw new Error('HTTP '+res.status);
+      const data = await res.json();
+      renderTrackRecord(data);
+    }catch(e){
+      trackRecordSubtitle.textContent = 'Konnte backtest_summary.json nicht laden — wurde der Backtest-Workflow schon mindestens einmal ausgeführt?';
+      trackRecordBody.innerHTML = '';
+    }
+  }
+
+  function renderTrackRecord(data){
+    const genDate = data.generated_at ? new Date(data.generated_at).toLocaleString('de-DE') : '–';
+    const e = data.engine;
+    if(!e){
+      trackRecordSubtitle.textContent = `Noch keine abgeschlossenen Trades im letzten Lauf · Stand: ${genDate}`;
+      trackRecordBody.innerHTML = '';
+      return;
+    }
+    trackRecordSubtitle.textContent = `${e.n} Trades über ${data.universe_size||'?'} Coins · Stand: ${genDate}`;
+    const winColor = e.win_rate>=50 ? 'var(--buy)' : 'var(--avoid)';
+    const retColor = e.avg_return>=0 ? 'var(--buy)' : 'var(--avoid)';
+    const baseline = data.baseline_random;
+    let edgeTxt = '';
+    if(baseline && baseline.avg_return!=null){
+      const edge = e.avg_return - baseline.avg_return;
+      edgeTxt = ` · ${edge>=0?'+':''}${edge.toFixed(1)} Punkte ggü. Zufalls-Baseline`;
+    }
+    const bhTxt = data.avg_buy_and_hold!=null
+      ? ` · Ø Buy-and-Hold zum Vergleich: ${data.avg_buy_and_hold>=0?'+':''}${data.avg_buy_and_hold.toFixed(1)}%`
+      : '';
+    trackRecordBody.innerHTML = `
+      <div class="pt-summary" style="display:grid;">
+        <div class="pt-summary__cell"><div class="pt-summary__label">Trades</div><div class="pt-summary__value">${e.n}</div></div>
+        <div class="pt-summary__cell"><div class="pt-summary__label">Trefferquote</div><div class="pt-summary__value" style="color:${winColor}">${e.win_rate.toFixed(0)}%</div></div>
+        <div class="pt-summary__cell"><div class="pt-summary__label">Ø Rendite</div><div class="pt-summary__value" style="color:${retColor}">${e.avg_return>=0?'+':''}${e.avg_return.toFixed(1)}%</div></div>
+        <div class="pt-summary__cell"><div class="pt-summary__label">Ø Drawdown</div><div class="pt-summary__value" style="color:var(--avoid)">${e.avg_max_drawdown!=null?e.avg_max_drawdown.toFixed(1)+'%':'–'}</div></div>
+      </div>
+      <div class="risk-flag" style="margin-top:0;color:var(--text-muted);background:var(--panel-sunken);border-color:var(--hairline);">
+        Rendite-Risiko-Verhältnis: ${e.return_to_risk!=null?e.return_to_risk.toFixed(2):'n/a'}${edgeTxt}${bhTxt}
+      </div>
+    `;
+  }
+
+  function renderRanking(){
+    const rows = watchlist
+      .map(id=>({id, m:computedMetrics[id], market:coinData[id]}))
+      .filter(r=>r.m && !r.m.insufficient && r.market)
+      .sort((a,b)=>b.m.conviction-a.m.conviction);
+    if(!rows.length){ rankWrap.classList.remove('show'); return; }
+    rankWrap.classList.add('show');
+    const dotColor = cls => cls==='buy' ? 'var(--buy)' : cls==='avoid' ? 'var(--avoid)' : 'var(--watch)';
+    rankBody.innerHTML = rows.map(r=>`
+      <div class="rank-row" data-id="${esc(r.id)}">
+        <span class="rank-sym">${esc(r.market.symbol.toUpperCase())}</span>
+        <span class="rank-mid"><span class="rank-dot" style="background:${dotColor(r.m.cls)}"></span><span class="rank-label">${r.m.label}</span></span>
+        <span>
+          <div class="rank-score" style="color:${dotColor(r.m.cls)}">${r.m.conviction}</div>
+          <div class="rank-delta ${r.m.chg24h>=0?'delta-up':'delta-down'}">${fmtPct(r.m.chg24h)}</div>
+        </span>
+      </div>`).join('');
+    rankBody.querySelectorAll('.rank-row').forEach(row=>{
+      row.addEventListener('click', ()=>{
+        const card = document.querySelector(`.card[data-cardid="${row.dataset.id}"]`);
+        if(card){ card.scrollIntoView({behavior:'smooth', block:'center'}); card.classList.add('open'); }
+      });
+    });
+  }
+
+  // Shared card builder used by both the personal watchlist and the discovery scan.
+  // mode: 'watchlist' -> footer shows a remove button. 'discovery' -> footer shows an "add to watchlist" button.
+  function buildCardEl(id, c, m, mode, loading){
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.dataset.cardid = (mode==='discovery' ? 'disc-' : '') + id;
+
+    if(!c || !m){
+      if(loading){
+        card.innerHTML = `<div class="card__top"><div class="skeleton-line" style="width:100px"></div></div>
+          <div class="skeleton-line" style="width:55%;height:19px;margin-bottom:12px"></div>
+          <div class="skeleton-line" style="width:100%;height:42px"></div>`;
+      } else {
+        card.classList.add('card--failed');
+        card.innerHTML = `
+          <div class="msg"><strong style="color:var(--text)">${esc(id)}</strong> konnte nicht geladen werden.</div>
+          <div style="display:flex;gap:8px;">
+            <button class="retry-btn" data-retry="${esc(id)}">Erneut versuchen</button>
+            ${mode==='watchlist' ? `<button class="remove-btn" data-id="${esc(id)}">entfernen</button>` : ''}
+          </div>`;
+      }
+      return card;
+    }
+
+    if(m.insufficient){
+      card.innerHTML = `
+        <div class="card__top">
+          <div class="card__id">${avatarHtml(c.symbol, c.image)}<div><div class="card__name">${esc(c.name)}</div><div class="card__sym">${esc(c.symbol)}</div></div></div>
+          ${mode==='watchlist' ? `<button class="remove-btn" data-id="${esc(id)}">entfernen</button>` : ''}
+        </div>
+        <div class="insufficient">${m.reason}</div>`;
+      return card;
+    }
+
+    if(mode==='watchlist') prevSignal[id] = m.cls;
+
+    card.dataset.signal = m.cls;
+    const sparkSvg = buildSparkline(m.__closesForSpark || []);
+    const tagsHtml = m.reasons.map(r=>
+      `<span class="tag ${r.warn?'tag--warn':(r.pos?'tag--pos':'tag--neg')}">${r.t}</span>`
+    ).join('') || `<span class="tag">keine starken Ausschläge in einer Kategorie</span>`;
+    const weeklyLabel = m.weeklyTrend===null ? 'n/a' : (m.weeklyTrend==='bullish'?'bullisch':'bärisch');
+    const chipIcon = m.cls==='buy'?'🟢':m.cls==='watch'?'🟡':'🔴';
+    const discoveryTag = mode==='discovery' ? '<span class="discover-tag">Entdeckt</span>' : '';
+    const footerAction = mode==='watchlist'
+      ? `<button class="remove-btn" data-id="${esc(id)}">entfernen</button>`
+      : `<button class="add-wl-btn" data-addwl="${esc(id)}">+ Zur Watchlist</button>`;
+    const ptBtn = `<button class="start-pt-btn" data-pt-start="${esc(id)}" data-pt-symbol="${esc(c.symbol)}" data-pt-name="${esc(c.name)}" data-pt-source="${esc(mode)}" data-pt-price="${m.price}" data-pt-score="${m.conviction}">📝 Probeversuch</button>`;
+
+    card.innerHTML = `
+      <div class="card__top">
+        <div class="card__id">
+          ${avatarHtml(c.symbol, c.image)}
+          <div style="min-width:0;"><div class="card__name">${esc(c.name)}${discoveryTag}</div><div class="card__sym">${esc(c.symbol)}</div></div>
+        </div>
+        <div class="signal-chip signal-chip--${m.cls}">
+          <span class="signal-chip__score">${m.conviction}</span>
+          <span class="signal-chip__label">${chipIcon} ${m.label}</span>
+        </div>
+      </div>
+
+      <div class="card__price-row">
+        <span class="card__price">${fmtPrice(m.price)}</span>
+        <span class="card__deltas">
+          <span class="${m.chg24h>=0?'delta-up':'delta-down'}">24h ${fmtPct(m.chg24h)}</span>
+          <span class="${m.chg7d>=0?'delta-up':'delta-down'}">7T ${fmtPct(m.chg7d)}</span>
+        </span>
+      </div>
+      <div class="phase-line"><strong>${m.phase}</strong> · Wochentrend: ${weeklyLabel}</div>
+
+      <div class="spark-wrap">${sparkSvg}<span class="spark-caption">60T</span></div>
+      <div class="tags">${tagsHtml}</div>
+
+      <button class="detail-toggle"><span>Details &amp; Risikokennzahlen</span><span class="chev">▾</span></button>
+      <div class="detail-body">
+        <div style="margin-top:10px;" class="breakdown">
+          ${bdBar('Trend', m.tScore)}
+          ${bdBar('Momentum', m.mScore)}
+          ${bdBar('Bollinger-Pos.', m.vScore)}
+          ${bdBar('Rel. Stärke BTC', m.rScore)}
+          ${bdBar('Volumen', m.volScore)}
+        </div>
+        <div class="risk-box">
+          <div class="risk-box__title">Risikoeinschätzung</div>
+          <div class="risk-grid">
+            <div><div class="risk-item__label">Volatilität (ann.)</div><div class="risk-item__value">${m.vol30!==null?m.vol30.toFixed(0)+'% p.a.':'n/a'}</div></div>
+            <div><div class="risk-item__label">Volatilitätsklasse</div><div class="risk-item__value">${m.volBand}</div></div>
+            <div><div class="risk-item__label">Techn. Stop-Loss</div><div class="risk-item__value">${fmtPrice(m.stopLoss)}</div></div>
+            <div><div class="risk-item__label">Max. Position (Heuristik)</div><div class="risk-item__value">${m.maxPosition!==null?m.maxPosition+'% Portfolio':'n/a'}</div></div>
+          </div>
+        </div>
+        <div class="card__foot">
+          <span class="card__updated">Basis: ${m.historyDays} Tage Historie</span>
+          <div style="display:flex;gap:6px;">${ptBtn}${footerAction}</div>
+        </div>
+      </div>
+    `;
+    card.querySelector('.detail-toggle').addEventListener('click', ()=> card.classList.toggle('open'));
+    return card;
+  }
+
+  function renderCards(loading){
+    grid.innerHTML = '';
+    emptyState.style.display = watchlist.length ? 'none' : 'block';
+
+    watchlist.forEach(id=>{
+      const card = buildCardEl(id, coinData[id], computedMetrics[id], 'watchlist', loading);
+      grid.appendChild(card);
+    });
+
+    grid.querySelectorAll('.remove-btn').forEach(btn=>{
+      btn.addEventListener('click', (e)=>{ e.stopPropagation(); removeCoin(btn.dataset.id); });
+    });
+    grid.querySelectorAll('[data-retry]').forEach(btn=>{
+      btn.addEventListener('click', ()=> refreshAll());
+    });
+  }
+
+  function buildShortTermCardEl(id, c, st){
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.dataset.cardid = 'st-' + id;
+    card.style.borderLeftColor = '#F0824F';
+
+    const hotLabel = st.score>=75 ? '🔥🔥 Sehr heiß' : '🔥 Heiß';
+    const ptBtn = `<button class="start-pt-btn" data-pt-start="${esc(id)}" data-pt-symbol="${esc(c.symbol)}" data-pt-name="${esc(c.name)}" data-pt-source="kurzfrist" data-pt-price="${c.current_price}" data-pt-score="${st.score}">📝 Probeversuch</button>`;
+
+    card.innerHTML = `
+      <div class="card__top">
+        <div class="card__id">
+          ${avatarHtml(c.symbol, c.image)}
+          <div style="min-width:0;"><div class="card__name">${esc(c.name)}</div><div class="card__sym">${esc(c.symbol)}</div></div>
+        </div>
+        <div class="flame-chip"><span class="flame-chip__score">${st.score}</span><span class="flame-chip__label">${hotLabel}</span></div>
+      </div>
+      <div class="card__price-row">
+        <span class="card__price">${fmtPrice(c.current_price)}</span>
+        <span class="card__deltas"><span class="${st.chg24h>=0?'delta-up':'delta-down'}">24h ${fmtPct(st.chg24h)}</span></span>
+      </div>
+      <div class="tags">
+        <span class="tag ${st.volScore>0?'tag--pos':st.volScore<0?'tag--neg':''}">Volumen ${st.volRatio!==null?st.volRatio.toFixed(1)+'× Ø':'n/a'}</span>
+        <span class="tag ${st.breakoutScore>0?'tag--pos':st.breakoutScore<0?'tag--neg':''}">${st.breakoutPct>0?'Ausbruch +'+st.breakoutPct.toFixed(1)+'% über 10T-Hoch':'kein neues 10T-Hoch'}</span>
+        <span class="tag ${st.accelScore>0?'tag--pos':st.accelScore<0?'tag--neg':''}">Beschleunigung ${st.accelDiff>=0?'+':''}${st.accelDiff.toFixed(1)}pp</span>
+      </div>
+      <div class="card__foot" style="padding-top:6px;">
+        <span class="card__updated">Nur Momentum — keine Trend-/Fundamentalbestätigung</span>
+        ${ptBtn}
+      </div>
+    `;
+    return card;
+  }
+
+  function renderShortTerm(){
+    const candidates = [];
+    Object.keys(coinHistory).forEach(id=>{
+      const hist = coinHistory[id];
+      const c = coinData[id];
+      if(!hist || hist.error || !hist.closes || !c) return;
+      const st = computeShortTermScore(hist.closes, hist.volumes);
+      if(st && st.score >= SHORTTERM_MIN_SCORE){
+        candidates.push({id, c, st});
+      }
+    });
+    candidates.sort((a,b)=> b.st.score - a.st.score);
+    const top = candidates.slice(0, SHORTTERM_MAX_RESULTS);
+
+    shortTermSection.style.display = top.length ? 'block' : 'none';
+    shortTermGrid.innerHTML = '';
+    top.forEach(cand=>{
+      shortTermGrid.appendChild(buildShortTermCardEl(cand.id, cand.c, cand.st));
+    });
+  }
+
+  function renderDiscoveryCards(loading){
+    discoveryGrid.innerHTML = '';
+    const hasAny = discoveryIds.length > 0;
+    discoveryEmpty.style.display = (!loading && !hasAny) ? 'block' : 'none';
+
+    discoveryIds.forEach(id=>{
+      const card = buildCardEl(id, coinData[id], computedMetrics[id], 'discovery', loading);
+      discoveryGrid.appendChild(card);
+    });
+
+    discoveryGrid.querySelectorAll('[data-addwl]').forEach(btn=>{
+      btn.addEventListener('click', (e)=>{
+        e.stopPropagation();
+        const id = btn.dataset.addwl;
+        btn.disabled = true;
+        btn.textContent = 'Hinzugefügt ✓';
+        if(!watchlist.includes(id)){ watchlist.push(id); saveWatchlist(); }
+        discoveryIds = discoveryIds.filter(x=>x!==id);
+        renderCards(false);
+        renderRanking();
+        renderTape();
+        setTimeout(()=> renderDiscoveryCards(false), 500);
+      });
+    });
+    discoveryGrid.querySelectorAll('[data-retry]').forEach(btn=>{
+      btn.addEventListener('click', ()=> runDiscoveryScan(true));
+    });
+  }
+
+  // ===================== FETCHING (hardened: retry + classified errors) =====================
+  async function fetchJson(url, retries){
+    retries = retries===undefined ? 1 : retries;
+    let res, err;
+    try{ res = await fetch(url); }catch(e){ err = e; }
+    if(res && res.ok){ return await res.json(); }
+    if(res && !res.ok){ err = new Error('HTTP_'+res.status); err.status = res.status; }
+    if(retries>0){ await sleep(1200); return fetchJson(url, retries-1); }
+    throw err;
+  }
+
+  function classifyError(e, label){
+    label = esc(label);
+    if(e && e.status){
+      if(e.status===429) return `<strong>${label}:</strong> Rate-Limit erreicht (HTTP 429) — die kostenlose API wird gerade stark genutzt. In 30–60&nbsp;Sek. erneut versuchen.`;
+      if(e.status===401 || e.status===403) return `<strong>${label}:</strong> Zugriff verweigert (HTTP ${e.status}) — die API verlangt möglicherweise inzwischen einen Schlüssel.`;
+      if(e.status>=500) return `<strong>${label}:</strong> Serverfehler bei der Datenquelle (HTTP ${e.status}).`;
+      return `<strong>${label}:</strong> HTTP-Fehler ${e.status}.`;
+    }
+    if(e && /Failed to fetch|NetworkError|Load failed/i.test(e.message||'')){
+      return `<strong>${label}:</strong> Verbindung fehlgeschlagen — prüf deine Internetverbindung und versuch es erneut.`;
+    }
+    return `<strong>${label}:</strong> ${esc(e && e.message ? e.message : 'unbekannter Fehler')}.`;
+  }
+
+  // ===================== DISCOVERY SCAN =====================
+  // Cheap pre-filter score from a single /coins/markets call (no history needed) —
+  // used only to rank/shortlist candidates, NOT shown to the user directly.
+  function discoveryPrefilterScore(coin, btcChg30d){
+    const c24 = coin.price_change_percentage_24h_in_currency;
+    const c7 = coin.price_change_percentage_7d_in_currency;
+    const c30 = coin.price_change_percentage_30d_in_currency;
+
+    let momS = 0;
+    if(c7!==null && c7!==undefined && c30!==null && c30!==undefined){
+      if(c7>0 && c30>0 && c24>0) momS = 2;
+      else if(c7>0 && c30>0) momS = 1;
+      // stabilizing-after-a-decline pattern: still down over 7d/30d but turning positive
+      // in the last 24h — exactly the kind of setup the full RSI/MACD engine is built to
+      // catch (oversold bounce), so the pre-filter must not silently discard it.
+      else if(c24>0 && c7<0 && c30<0) momS = 1;
+      else if(c7<0 && c30<0 && c24<0) momS = -2;
+      else if(c7<0 && c30<0) momS = -1;
+    }
+
+    let relS = 0;
+    if(c30!==null && c30!==undefined && btcChg30d!==null){
+      const rs = c30 - btcChg30d;
+      relS = relStrengthScore(rs);
+    }
+
+    let turnS = 0;
+    if(coin.total_volume && coin.market_cap){
+      const turnover = coin.total_volume / coin.market_cap;
+      if(turnover>0.15) turnS = 2; else if(turnover>0.08) turnS = 1;
+      else if(turnover<0.02) turnS = -1;
+    }
+
+    return momS*0.4 + relS*0.35 + turnS*0.25;
+  }
+
+  async function fetchUniverse(){
+    const url = `${CG}/coins/markets?vs_currency=${VS}&order=market_cap_desc&per_page=${DISCOVERY_UNIVERSE_SIZE}&page=1&price_change_percentage=24h,7d,30d&sparkline=false`;
+    return fetchJson(url, 1);
+  }
+
+  function setDiscoveryProgress(done, total, label){
+    if(total<=0){ discoveryProgressLine.classList.remove('show'); discoveryProgressLabel.classList.remove('show'); return; }
+    discoveryProgressLine.classList.add('show'); discoveryProgressLabel.classList.add('show');
+    discoveryProgressFill.style.width = Math.round((done/total)*100) + '%';
+    discoveryProgressLabel.textContent = label;
+    if(done>=total){ setTimeout(()=>{ discoveryProgressLine.classList.remove('show'); discoveryProgressLabel.classList.remove('show'); }, 400); }
+  }
+
+  async function runDiscoveryScan(force){
+    if(isScanning) return;
+    if(!force){
+      let lastScan = null;
+      try{ lastScan = localStorage.getItem('signalstation-lastscan'); }catch(e){ /* storage unavailable — just proceed with a scan */ }
+      if(lastScan){
+        const ageMin = (Date.now() - parseInt(lastScan,10)) / 60000;
+        if(ageMin < DISCOVERY_STALE_MINUTES){
+          discoverySubtitle.textContent = `Letzter Scan vor ${Math.round(ageMin)} Min. — automatisch alle ${DISCOVERY_STALE_MINUTES} Min. erneuert.`;
+          return;
+        }
+      }
+    }
+
+    isScanning = true;
+    rescanBtn.disabled = true;
+    rescanBtn.textContent = 'Scanne…';
+    discoveryErrorBanner.classList.remove('show');
+    discoverySubtitle.textContent = `Scanne Top ${DISCOVERY_UNIVERSE_SIZE} Coins nach Marktkapitalisierung…`;
+
+    try{
+      setDiscoveryProgress(0, DISCOVERY_SHORTLIST_SIZE+1, 'Lade Marktübersicht…');
+      const universe = await fetchUniverse();
+      const btcRow = universe.find(c=>c.id==='bitcoin');
+      const btcChg30d = btcRow ? btcRow.price_change_percentage_30d_in_currency : null;
+
+      if(!btcClosesCache){
+        try{ btcClosesCache = (await fetchHistory('bitcoin')).closes; }catch(e){ /* fall back to manual 30d only, handled by computeAllMetrics' null-guards */ }
+      }
+
+      const candidates = universe
+        .filter(c => !DISCOVERY_EXCLUDE.has(c.id))
+        .filter(c => !watchlist.includes(c.id))
+        .map(c => ({ coin:c, pre: discoveryPrefilterScore(c, btcChg30d) }))
+        .sort((a,b)=> b.pre - a.pre)
+        .slice(0, DISCOVERY_SHORTLIST_SIZE);
+
+      // cache the market rows for the shortlist so the card renderer can use them
+      candidates.forEach(cand => { coinData[cand.coin.id] = cand.coin; });
+
+      const shortlistResults = [];
+      for(let i=0;i<candidates.length;i++){
+        const id = candidates[i].coin.id;
+        setDiscoveryProgress(i+1, DISCOVERY_SHORTLIST_SIZE+1, `Tiefenanalyse: ${candidates[i].coin.symbol.toUpperCase()} (${i+1}/${candidates.length})…`);
+        try{
+          const hist = await fetchHistory(id);
+          coinHistory[id] = hist;
+          const m = computeAllMetrics(id, coinData[id], hist, btcClosesCache);
+          if(!m.insufficient && hist.closes) m.__closesForSpark = hist.closes.slice(-60);
+          computedMetrics[id] = m;
+          if(!m.insufficient) shortlistResults.push({id, conviction:m.conviction});
+        }catch(e){
+          // a single failed candidate shouldn't derail the whole scan — just skip it
+        }
+        await sleep(300);
+      }
+      setDiscoveryProgress(DISCOVERY_SHORTLIST_SIZE+1, DISCOVERY_SHORTLIST_SIZE+1, 'Fertig.');
+
+      discoveryIds = shortlistResults
+        .filter(r => r.conviction >= DISCOVERY_MIN_SCORE)
+        .sort((a,b)=> b.conviction - a.conviction)
+        .slice(0, DISCOVERY_MAX_RESULTS)
+        .map(r=>r.id);
+
+      try{ localStorage.setItem('signalstation-lastscan', String(Date.now())); }catch(e){ /* storage unavailable — non-fatal, just means it'll rescan next open */ }
+      discoverySubtitle.textContent = discoveryIds.length
+        ? `${discoveryIds.length} Kandidat${discoveryIds.length===1?'':'en'} aus ${DISCOVERY_UNIVERSE_SIZE} geprüften Coins — gerade eben gescannt.`
+        : `${candidates.length} Kandidaten geprüft, keiner erreichte die Schwelle — gerade eben gescannt.`;
+
+    }catch(e){
+      discoveryErrorBanner.innerHTML = '<strong>Scan fehlgeschlagen:</strong> ' + classifyError(e, 'Marktübersicht');
+      discoveryErrorBanner.classList.add('show');
+      discoverySubtitle.textContent = 'Scan konnte nicht abgeschlossen werden.';
+    }finally{
+      renderDiscoveryCards(false);
+      renderShortTerm();
+      isScanning = false;
+      rescanBtn.disabled = false;
+      rescanBtn.textContent = 'Neu scannen';
+    }
+  }
+
+  async function fetchMarkets(ids){
+    const url = `${CG}/coins/markets?vs_currency=${VS}&ids=${ids.join(',')}&order=market_cap_desc&price_change_percentage=24h,7d&sparkline=false`;
+    const arr = await fetchJson(url, 1);
+    const map = {};
+    (arr||[]).forEach(c=>map[c.id]=c);
+    return map;
+  }
+  async function fetchHistory(id){
+    const url = `${CG}/coins/${id}/market_chart?vs_currency=${VS}&days=${HISTORY_DAYS}&interval=daily`;
+    const json = await fetchJson(url, 1);
+    return { closes: (json.prices||[]).map(p=>p[1]), volumes: (json.total_volumes||[]).map(v=>v[1]) };
+  }
+  async function fetchGlobal(){
+    try{
+      const json = await fetchJson(`${CG}/global`, 1);
+      const dom = json.data.market_cap_percentage.btc;
+      const capChange = json.data.market_cap_change_percentage_24h_usd;
+      document.getElementById('mDom').textContent = dom.toFixed(1) + '%';
+      const mCapEl = document.getElementById('mCap');
+      mCapEl.textContent = fmtPct(capChange);
+      mCapEl.style.color = capChange>=0 ? 'var(--buy)' : 'var(--avoid)';
+    }catch(e){}
+  }
+  async function fetchFearGreed(){
+    try{
+      const json = await fetchJson(FNG, 1);
+      const d = json.data[0];
+      const val = parseInt(d.value,10);
+      let color = 'var(--watch)';
+      if(val<30) color='var(--avoid)'; else if(val>60) color='var(--buy)';
+      const map = {'Extreme Fear':'Extreme Angst','Fear':'Angst','Neutral':'Neutral','Greed':'Gier','Extreme Greed':'Extreme Gier'};
+      const label = map[d.value_classification] || d.value_classification;
+      const el = document.getElementById('mFng');
+      el.textContent = val + ' ' + label;
+      el.style.color = color;
+    }catch(e){}
+  }
+
+  function setProgress(done, total, label){
+    if(total<=0){ progressLine.classList.remove('show'); progressLabel.classList.remove('show'); return; }
+    progressLine.classList.add('show'); progressLabel.classList.add('show');
+    progressFill.style.width = Math.round((done/total)*100) + '%';
+    progressLabel.textContent = label;
+    if(done>=total){ setTimeout(()=>{ progressLine.classList.remove('show'); progressLabel.classList.remove('show'); }, 400); }
+  }
+
+  async function refreshAll(){
+    if(isRefreshing) return;
+    isRefreshing = true;
+    refreshBtn.disabled = true;
+    refreshBtn.textContent = 'Lädt…';
+    clearError();
+
+    // Include coins from open paper trades even if they're not in the watchlist, so
+    // their live P&L keeps updating — this reuses the same single markets call rather
+    // than firing an extra request per paper-traded coin.
+    const ptCoinIds = paperTrades.filter(t=>t.status==='open').map(t=>t.coinId);
+    const fetchIds = Array.from(new Set([...watchlist, ...ptCoinIds]));
+
+    if(!fetchIds.length){
+      renderCards(false); renderRanking(); renderTape(); renderPaperTrades();
+      isRefreshing = false; refreshBtn.disabled = false; refreshBtn.textContent = 'Aktualisieren';
+      return;
+    }
+
+    renderCards(true);
+
+    const errors = [];
+    let marketsOk = false;
+    const totalSteps = watchlist.length + 2;
+    let step = 0;
+
+    try{
+      setProgress(step, totalSteps, 'Lade aktuelle Kurse…');
+      coinData = await fetchMarkets(fetchIds);
+      marketsOk = true;
+      renderPaperTrades(); // render P&L immediately with fresh prices, don't wait on the slower history loop below
+    }catch(e){
+      errors.push(classifyError(e, 'Kursdaten'));
+    }
+    step++;
+
+    if(marketsOk){
+      setProgress(step, totalSteps, 'Lade BTC-Basis für relative Stärke…');
+      try{
+        let btcHist;
+        if(watchlist.includes('bitcoin') && coinHistory['bitcoin'] && !coinHistory['bitcoin'].error){
+          btcHist = coinHistory['bitcoin'];
+        } else {
+          btcHist = await fetchHistory('bitcoin');
+        }
+        btcClosesCache = btcHist.closes;
+        if(watchlist.includes('bitcoin')) coinHistory['bitcoin'] = btcHist;
+      }catch(e){
+        errors.push(classifyError(e, 'BTC-Basisdaten'));
+      }
+      step++;
+
+      for(const id of watchlist){
+        setProgress(step, totalSteps, `Lade Historie (${step+1}/${totalSteps})…`);
+        try{
+          if(id==='bitcoin' && coinHistory['bitcoin']){
+            // already fetched above
+          } else {
+            coinHistory[id] = await fetchHistory(id);
+          }
+        }catch(e){
+          errors.push(classifyError(e, coinData[id]?coinData[id].symbol.toUpperCase():id));
+          if(!coinHistory[id]) coinHistory[id] = {error:true};
+        }
+        step++;
+        await sleep(300);
+      }
+      setProgress(totalSteps, totalSteps, 'Fertig.');
+
+      watchlist.forEach(id=>{
+        const m = computeAllMetrics(id, coinData[id], coinHistory[id], btcClosesCache);
+        if(!m.insufficient && coinHistory[id] && coinHistory[id].closes){
+          m.__closesForSpark = coinHistory[id].closes.slice(-60);
+        }
+        computedMetrics[id] = m;
+      });
+
+      lastUpdatedEl.textContent = 'Stand: ' + new Date().toLocaleTimeString('de-DE');
+    } else {
+      setProgress(0,0,'');
+    }
+
+    renderCards(false);
+    renderRanking();
+    renderTape();
+    renderPaperTrades();
+    renderShortTerm();
+
+    if(errors.length){
+      showError('<br>' + errors.join('<br>'));
+    }
+
+    isRefreshing = false;
+    refreshBtn.disabled = false;
+    refreshBtn.textContent = 'Aktualisieren';
+  }
+
+  function setupAutoRefresh(){
+    if(refreshTimer) clearInterval(refreshTimer);
+    const mins = parseInt(intervalSelect.value,10);
+    if(mins>0) refreshTimer = setInterval(refreshAll, mins*60*1000);
+  }
+
+  let searchDebounce = null;
+  searchInput.addEventListener('input', ()=>{
+    clearTimeout(searchDebounce);
+    const q = searchInput.value.trim();
+    if(q.length<2){ suggestionsBox.classList.remove('open'); return; }
+    searchDebounce = setTimeout(async ()=>{
+      try{
+        const json = await fetchJson(`${CG}/search?query=${encodeURIComponent(q)}`, 0);
+        const coins = (json.coins||[]).slice(0,8);
+        if(!coins.length){ suggestionsBox.classList.remove('open'); return; }
+        suggestionsBox.innerHTML = coins.map(c=>
+          `<div class="suggestion" data-id="${esc(c.id)}"><img src="${esc(c.thumb)}" alt="" onerror="this.remove()"><span>${esc(c.name)}</span><span class="sym">${esc(c.symbol)}</span></div>`
+        ).join('');
+        suggestionsBox.classList.add('open');
+        suggestionsBox.querySelectorAll('.suggestion').forEach(el=>{
+          el.addEventListener('click', ()=>addCoin(el.dataset.id));
+        });
+      }catch(e){}
+    }, 350);
+  });
+  document.addEventListener('click',(e)=>{
+    if(!e.target.closest('.search-wrap')) suggestionsBox.classList.remove('open');
+  });
+
+  function addCoin(id){
+    if(watchlist.includes(id)){ searchInput.value=''; suggestionsBox.classList.remove('open'); return; }
+    watchlist.push(id);
+    searchInput.value=''; suggestionsBox.classList.remove('open');
+    saveWatchlist();
+    refreshAll();
+  }
+
+  function removeCoin(id){
+    watchlist = watchlist.filter(x=>x!==id);
+    delete coinData[id]; delete coinHistory[id]; delete computedMetrics[id]; delete prevSignal[id];
+    saveWatchlist();
+    renderCards(false); renderRanking(); renderTape();
+  }
+
+  // ===================== PAPER TRADES =====================
+  function startPaperTrade(coinId, symbol, name, source, entryPrice, entryScore){
+    paperTrades.push({
+      id: 'pt' + Date.now().toString(36) + Math.random().toString(36).slice(2,7),
+      coinId, symbol, name, source,
+      entryPrice, entryScore,
+      entryDate: new Date().toISOString(),
+      notionalEur: ptDefaultNotional,
+      status: 'open',
+      closePrice: null,
+      closeDate: null
+    });
+    savePaperTrades();
+    renderPaperTrades();
+  }
+
+  function closePaperTrade(tradeId){
+    const t = paperTrades.find(x=>x.id===tradeId);
+    if(!t) return;
+    const c = coinData[t.coinId];
+    const closePrice = c ? c.current_price : t.entryPrice; // fallback: if we truly have no live price, close flat rather than crash
+    t.closePrice = closePrice;
+    t.closeDate = new Date().toISOString();
+    t.status = 'closed';
+    savePaperTrades();
+    renderPaperTrades();
+  }
+
+  function fmtDateShort(iso){
+    const d = new Date(iso);
+    return d.toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit'}) + ' ' + d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});
+  }
+  function daysHeld(startIso, endIso){
+    const ms = new Date(endIso).getTime() - new Date(startIso).getTime();
+    const d = ms / 86400000;
+    if(d < 1) return 'unter 1 Tag';
+    return Math.round(d) + (Math.round(d)===1 ? ' Tag' : ' Tage');
+  }
+
+  // Krypto-Anteil basiert auf den NOTIONAL-BETRÄGEN offener Probeversuche, nicht auf
+  // echten Positionen — die App hat keine Möglichkeit, dein tatsächliches Depot/Wallet
+  // zu kennen. Trage reale Werte ein, wenn du das ernsthaft als Grenze nutzen willst.
+  //
+  // Bewusst zwei getrennte Balken statt einem gemeinsamen "Krypto"-Balken: Bitcoin und
+  // Altcoins sind kategorial unterschiedliches Risiko (siehe Backtest -- Bitcoin -43%,
+  // Altcoins -63% bis -80% im selben Zeitraum). Eine einzelne "Krypto"-Grenze würde
+  // diesen Unterschied verschleiern und entweder Bitcoin künstlich einschränken oder
+  // Altcoins zu viel Raum geben.
+  function renderCapBarInto(el, label, notional, capPct){
+    if(portfolioTotal<=0){ el.style.display = 'none'; return; }
+    el.style.display = 'block';
+    const pct = (notional/portfolioTotal)*100;
+    const capReached = pct >= capPct;
+    const fillColor = capReached ? 'var(--avoid)' : (pct >= capPct*0.8 ? 'var(--watch)' : 'var(--buy)');
+    const fillWidth = Math.min(100, pct);
+    const capPos = Math.min(100, capPct);
+    el.innerHTML = `
+      <div class="portfolio-cap-bar__row">
+        <span>${label}</span>
+        <span class="portfolio-cap-bar__pct" style="color:${fillColor}">${pct.toFixed(1)}%</span>
+      </div>
+      <div class="portfolio-cap-bar__track">
+        <div class="portfolio-cap-bar__fill" style="width:${fillWidth}%;background:${fillColor};"></div>
+        <div class="portfolio-cap-bar__cap-mark" style="left:${capPos}%;" title="Grenze: ${capPct}%"></div>
+      </div>
+      ${capReached ? `<div class="portfolio-cap-bar__warning">⚠️ Grenze von ${capPct}% erreicht/überschritten — aktuell ${fmtPrice(notional)} von ${fmtPrice(portfolioTotal)} Gesamtvermögen.</div>` : ''}
+    `;
+  }
+
+  function renderPortfolioCap(){
+    const open = paperTrades.filter(t=>t.status==='open');
+    const btcNotional = open.filter(t=>t.coinId==='bitcoin').reduce((sum,t)=> sum + (t.notionalEur||0), 0);
+    const altNotional = open.filter(t=>t.coinId!=='bitcoin').reduce((sum,t)=> sum + (t.notionalEur||0), 0);
+    renderCapBarInto(portfolioBtcCapBar, 'Bitcoin-Anteil am Gesamtvermögen (simuliert)', btcNotional, portfolioBtcCapPct);
+    renderCapBarInto(portfolioAltCapBar, 'Altcoin-Anteil am Gesamtvermögen (simuliert)', altNotional, portfolioAltCapPct);
+  }
+
+  function renderPaperTrades(){
+    renderPortfolioCap();
+    const open = paperTrades.filter(t=>t.status==='open');
+    const closedT = paperTrades.filter(t=>t.status==='closed').sort((a,b)=> new Date(b.closeDate)-new Date(a.closeDate));
+
+    ptEmpty.style.display = paperTrades.length ? 'none' : 'block';
+
+    const summary = summarizePaperTrades(paperTrades);
+    if(paperTrades.length){
+      ptSummary.style.display = 'grid';
+      const winColor = summary.winRate===null ? 'var(--text)' : (summary.winRate>=50 ? 'var(--buy)' : 'var(--avoid)');
+      const retColor = summary.avgReturn===null ? 'var(--text)' : (summary.avgReturn>=0 ? 'var(--buy)' : 'var(--avoid)');
+      ptSummary.innerHTML = `
+        <div class="pt-summary__cell"><div class="pt-summary__label">Offen</div><div class="pt-summary__value">${summary.openCount}</div></div>
+        <div class="pt-summary__cell"><div class="pt-summary__label">Geschlossen</div><div class="pt-summary__value">${summary.closedCount}</div></div>
+        <div class="pt-summary__cell"><div class="pt-summary__label">Trefferquote</div><div class="pt-summary__value" style="color:${winColor}">${summary.winRate!==null?summary.winRate.toFixed(0)+'%':'–'}</div></div>
+        <div class="pt-summary__cell"><div class="pt-summary__label">Ø Rendite</div><div class="pt-summary__value" style="color:${retColor}">${summary.avgReturn!==null?(summary.avgReturn>=0?'+':'')+summary.avgReturn.toFixed(1)+'%':'–'}</div></div>
+      `;
+    } else {
+      ptSummary.style.display = 'none';
+    }
+
+    ptOpenList.innerHTML = open.map(t=>{
+      const c = coinData[t.coinId];
+      const currentPrice = c ? c.current_price : null;
+      const {pnlPct, pnlEur} = paperTradePnl(t.entryPrice, currentPrice, t.notionalEur);
+      const pnlColor = pnlPct===null ? 'var(--text-muted)' : (pnlPct>=0 ? 'var(--buy)' : 'var(--avoid)');
+      return `
+        <div class="pt-row">
+          <div class="pt-row__top">
+            <div class="pt-row__coin">
+              ${avatarHtml(t.symbol, '')}
+              <div><div class="pt-row__name">${esc(t.name)}</div><div class="pt-row__meta">Start: ${fmtDateShort(t.entryDate)} · ${esc(t.source)} · Score ${t.entryScore}</div></div>
+            </div>
+            <div class="pt-row__pnl">
+              <div class="pt-row__pnl-pct" style="color:${pnlColor}">${pnlPct!==null?(pnlPct>=0?'+':'')+pnlPct.toFixed(1)+'%':'lädt…'}</div>
+              <div class="pt-row__pnl-eur" style="color:${pnlColor}">${pnlEur!==null?(pnlEur>=0?'+':'-')+'€'+Math.abs(pnlEur).toFixed(2):''}</div>
+            </div>
+          </div>
+          <div class="pt-row__prices">
+            <span>Einstieg: ${fmtPrice(t.entryPrice)}</span>
+            <span>Aktuell: ${currentPrice!==null?fmtPrice(currentPrice):'–'}</span>
+            <span>Einsatz: €${t.notionalEur}</span>
+          </div>
+          <button class="pt-close-btn" data-pt-close="${esc(t.id)}">Schließen &amp; auswerten</button>
+        </div>`;
+    }).join('');
+
+    ptOpenList.querySelectorAll('[data-pt-close]').forEach(btn=>{
+      btn.addEventListener('click', ()=> closePaperTrade(btn.dataset.ptClose));
+    });
+
+    ptHistoryToggle.style.display = closedT.length ? 'flex' : 'none';
+    ptHistoryLabel.textContent = `Verlauf anzeigen (${closedT.length})`;
+    ptClosedList.innerHTML = closedT.map(t=>{
+      const {pnlPct, pnlEur} = paperTradePnl(t.entryPrice, t.closePrice, t.notionalEur);
+      const pnlColor = pnlPct===null ? 'var(--text-muted)' : (pnlPct>=0 ? 'var(--buy)' : 'var(--avoid)');
+      return `
+        <div class="pt-closed-row">
+          <div>
+            <div style="font-weight:600;">${esc(t.symbol.toUpperCase())}</div>
+            <div class="pt-closed-row__meta">${fmtDateShort(t.entryDate)} → ${fmtDateShort(t.closeDate)} · ${daysHeld(t.entryDate,t.closeDate)}</div>
+          </div>
+          <div style="text-align:right;color:${pnlColor};font-family:var(--font-mono);font-weight:700;">
+            ${pnlPct!==null?(pnlPct>=0?'+':'')+pnlPct.toFixed(1)+'%':'n/a'}
+          </div>
+        </div>`;
+    }).join('');
+  }
+
+  document.addEventListener('click', (e)=>{
+    const startBtn = e.target.closest('[data-pt-start]');
+    if(startBtn){
+      startPaperTrade(
+        startBtn.dataset.ptStart, startBtn.dataset.ptSymbol, startBtn.dataset.ptName,
+        startBtn.dataset.ptSource, parseFloat(startBtn.dataset.ptPrice), parseInt(startBtn.dataset.ptScore,10)
+      );
+      startBtn.textContent = 'Gestartet ✓';
+      startBtn.disabled = true;
+    }
+  });
+
+  ptDefaultInput.addEventListener('change', ()=>{
+    const n = parseFloat(ptDefaultInput.value);
+    if(!isNaN(n) && n>0){ ptDefaultNotional = n; savePtDefault(); }
+  });
+  portfolioTotalInput.addEventListener('change', ()=>{
+    const n = parseFloat(portfolioTotalInput.value);
+    portfolioTotal = (!isNaN(n) && n>=0) ? n : 0;
+    savePortfolioSettings();
+    renderPortfolioCap();
+  });
+  portfolioBtcCapInput.addEventListener('change', ()=>{
+    const n = parseFloat(portfolioBtcCapInput.value);
+    if(!isNaN(n) && n>0){ portfolioBtcCapPct = n; savePortfolioSettings(); renderPortfolioCap(); }
+  });
+  portfolioAltCapInput.addEventListener('change', ()=>{
+    const n = parseFloat(portfolioAltCapInput.value);
+    if(!isNaN(n) && n>0){ portfolioAltCapPct = n; savePortfolioSettings(); renderPortfolioCap(); }
+  });
+  ptHistoryToggle.addEventListener('click', ()=>{
+    ptHistoryToggle.classList.toggle('open');
+    ptClosedList.classList.toggle('open');
+  });
+  watcherRepoInput.addEventListener('change', ()=>{
+    watcherRepo = watcherRepoInput.value.trim();
+    try{ localStorage.setItem('signalstation-watcher-repo', watcherRepo); }catch(e){}
+    fetchBriefing();
+    fetchTrackRecord();
+  });
+
+  // ===================== TAB-NAVIGATION =====================
+  const tabPages = document.querySelectorAll('.tab-page');
+  const tabButtons = document.querySelectorAll('.tabbar__btn');
+
+  function switchTab(name){
+    tabPages.forEach(el => { el.style.display = (el.dataset.tab === name) ? '' : 'none'; });
+    tabButtons.forEach(btn => { btn.classList.toggle('active', btn.dataset.tabTarget === name); });
+    try{ localStorage.setItem('signalstation-active-tab', name); }catch(e){}
+    window.scrollTo({top:0, behavior:'instant'});
+  }
+  tabButtons.forEach(btn=>{
+    btn.addEventListener('click', ()=> switchTab(btn.dataset.tabTarget));
+  });
+  const homeWelcomeSetupBtn = document.getElementById('homeWelcomeSetupBtn');
+  homeWelcomeSetupBtn.addEventListener('click', ()=>{
+    switchTab('settings');
+    setTimeout(()=> watcherRepoInput.focus(), 150);
+  });
+
+  refreshBtn.addEventListener('click', refreshAll);
+  intervalSelect.addEventListener('change', setupAutoRefresh);
+  rescanBtn.addEventListener('click', ()=> runDiscoveryScan(true));
+
+  (async function init(){
+    if(location.protocol === 'file:'){
+      showError('<strong>Diese Seite läuft gerade als lokale Datei, nicht als gehostete Webseite.</strong><br>Browser blockieren Netzwerk-Anfragen von direkt geöffneten Dateien aus Sicherheitsgründen — das hat nichts mit deiner Internetverbindung zu tun. Lade die Datei bei GitHub Pages (oder Glitch) hoch und öffne die echte https://-URL, dann funktioniert der Live-Abruf normal.');
+    }
+    let startTab = 'home';
+    try{ startTab = localStorage.getItem('signalstation-active-tab') || 'home'; }catch(e){}
+    switchTab(startTab);
+
+    loadWatchlist();
+    loadPaperTrades();
+    renderPaperTrades();
+    setupAutoRefresh();
+    fetchFearGreed();
+    fetchGlobal();
+    fetchBriefing();
+    fetchTrackRecord();
+    await refreshAll();       // personal watchlist first — also warms up btcClosesCache
+    runDiscoveryScan(false);  // then the market scan (skips itself if a recent scan is still fresh)
+  })();
+
+})();
+</script>
+</body>
+</html>
